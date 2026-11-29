@@ -1,11 +1,12 @@
 type PolicySectionProps = {
   title: string;
+  id?: string;
   children: React.ReactNode;
 };
 
-function PolicySection({ title, children }: PolicySectionProps) {
+function PolicySection({ title, id, children }: PolicySectionProps) {
   return (
-    <div className="wrapper-blue u-mb-2 u-scroll-none">
+    <div id={id} className="wrapper-blue u-mb-2 u-scroll-none">
       <div className="wrapper-blue-header u-p-20-around">
         <div className="wrapper-header u-mb-0">
           <p className="text-paragraph u-extra-bold u-text-white u-mb-0 u-mr-2">
@@ -82,7 +83,7 @@ export default function PrivacyPolicyContent() {
         </ul>
       </PolicySection>
 
-      <PolicySection title="3) How We Use Information">
+      <PolicySection id="do-not-sell" title="3) How We Use Information">
         <p>We use the information we collect to:</p>
         <ul>
           <li>Schedule and manage intro calls and project inquiries</li>

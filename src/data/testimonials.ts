@@ -91,3 +91,14 @@ export const TESTIMONIALS: Testimonial[] = [
       "We just want to thank Milton at BLURRD Studio for their fantastic work on our website. He went beyond our expectations and made the process easy and stress free. If you are looking for a web developer who is ACTUALLY knowledgeable, Milton is the guy for you. Can not thank him enough!!",
   },
 ];
+
+/** Homepage and services: business-side quotes only. Artist quotes stay in TESTIMONIALS. */
+export const BUSINESS_TESTIMONIALS: Testimonial[] = TESTIMONIALS.filter(
+  (t) =>
+    ![
+      "FendiSean",
+      "Charlie Pachas",
+      "Izabel Perez",
+      "Vending Nerds",
+    ].includes(t.name)
+);

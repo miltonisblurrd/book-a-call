@@ -1,7 +1,7 @@
 import type { ContentItem } from "@/lib/content";
 import Link from "next/link";
+import CloseCta from "./CloseCta";
 import OtherCaseStudies from "./OtherCaseStudies";
-import PageCta from "./PageCta";
 import TestimonialsSection from "./TestimonialsSection";
 import WebflowContent from "./WebflowContent";
 
@@ -145,10 +145,12 @@ export default function CaseStudyTemplate({
       </section>
 
       <OtherCaseStudies excludeSlug={caseStudy.slug} />
-      <TestimonialsSection />
+      <TestimonialsSection businessOnly />
 
-      <PageCta
-        headline={details.ctaHeadline || "Need Complex Work Made Clear?"}
+      <CloseCta
+        headline={
+          details.ctaHeadline || "Your business outgrew the spreadsheet."
+        }
       />
     </>
   );

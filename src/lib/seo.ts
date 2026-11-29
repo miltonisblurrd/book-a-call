@@ -34,6 +34,7 @@ type BuildPageMetadataInput = {
   path: string;
   ogImage?: string;
   type?: "website" | "article";
+  keywords?: string[];
 };
 
 export function buildPageMetadata({
@@ -42,6 +43,7 @@ export function buildPageMetadata({
   path,
   ogImage,
   type = "website",
+  keywords,
 }: BuildPageMetadataInput): Metadata {
   const decodedTitle = decodeHtmlEntities(title).trim();
   const decodedDescription = decodeHtmlEntities(description).trim();
@@ -51,6 +53,7 @@ export function buildPageMetadata({
   return {
     title: { absolute: decodedTitle },
     description: decodedDescription,
+    ...(keywords && keywords.length > 0 ? { keywords } : {}),
     alternates: {
       canonical: path,
     },
@@ -77,8 +80,33 @@ export function organizationSchema() {
     "@type": "Organization",
     "@id": ORGANIZATION_ID,
     name: SITE_NAME,
+    alternateName: "BLURRD",
+    description:
+      "BLURRD Studio is a senior brand, web, and software studio. We build brand identities, websites, and custom operating systems (CRMs, admin, client, and crew portals, scheduling, inventory, payments, and AI dashboards) for service, construction, and logistics companies.",
     url: SITE_URL,
     logo: absoluteUrl("/images/BLURRD.svg"),
+    foundingDate: "2016",
+    email: "milton@blurrdstudio.com",
+    founder: { "@type": "Person", name: "Milton Amaya" },
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Las Vegas",
+      addressRegion: "NV",
+      addressCountry: "US",
+    },
+    knowsAbout: [
+      "Brand identity",
+      "Website design",
+      "Webflow development",
+      "Next.js development",
+      "Custom CRM development",
+      "Field service software",
+      "Client portals",
+      "Scheduling and dispatch software",
+      "Inventory management software",
+      "AI dashboards",
+      "Answer engine optimization",
+    ],
     sameAs: [
       "https://x.com/BlurrdStudio",
       "https://www.instagram.com/blurrdstudio/",
@@ -101,25 +129,14 @@ export function websiteSchema() {
 export function localBusinessSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "ProfessionalService",
     "@id": `${SITE_URL}/#localbusiness`,
     name: SITE_NAME,
+    description:
+      "Brand, website, and custom operating systems for service, construction, and logistics companies.",
     image: DEFAULT_OG_IMAGE,
     url: SITE_URL,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Las Vegas",
-      addressRegion: "NV",
-      addressCountry: "US",
-    },
-    areaServed: {
-      "@type": "City",
-      name: "Las Vegas",
-      containedInPlace: {
-        "@type": "State",
-        name: "Nevada",
-      },
-    },
+    areaServed: "Worldwide",
     sameAs: [
       "https://x.com/BlurrdStudio",
       "https://www.instagram.com/blurrdstudio/",
@@ -226,6 +243,8 @@ export function serviceSchema(input: {
   description: string;
   path: string;
   serviceType: string;
+  audience?: string;
+  areaServed?: string;
 }) {
   return {
     "@context": "https://schema.org",
@@ -237,7 +256,18 @@ export function serviceSchema(input: {
     provider: {
       "@id": ORGANIZATION_ID,
     },
-    areaServed: "Worldwide",
+    areaServed: input.areaServed ?? "United States",
+    ...(input.audience
+      ? { audience: { "@type": "BusinessAudience", audienceType: input.audience } }
+      : {}),
+    offers: {
+      "@type": "Offer",
+      priceSpecification: {
+        "@type": "PriceSpecification",
+        minPrice: 7500,
+        priceCurrency: "USD",
+      },
+    },
   };
 }
 

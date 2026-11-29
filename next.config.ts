@@ -9,9 +9,31 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      { source: "/learn", destination: "/blog", permanent: true },
+      { source: "/services/design", destination: "/services/websites", permanent: true },
       {
-        source: "/learn",
-        destination: "/blog",
+        source: "/services/development",
+        destination: "/services/operating-systems",
+        permanent: true,
+      },
+      {
+        source: "/mobile-apps-games",
+        destination: "/services/operating-systems/web-and-mobile-apps",
+        permanent: true,
+      },
+      { source: "/blurrd-studio-advantages", destination: "/about", permanent: true },
+      { source: "/self-service-project-request", destination: "/book-a-call", permanent: true },
+      { source: "/home", destination: "/", permanent: true },
+      { source: "/coming-soon", destination: "/", permanent: true },
+      { source: "/las-vegas", destination: "/las-vegas/design", permanent: true },
+      {
+        source: "/blog/2027-web-trends-for-las-vegas-companies",
+        destination: "/las-vegas/design",
+        permanent: true,
+      },
+      {
+        source: "/blog/brand-and-product-alignment-for-vegas-tech",
+        destination: "/las-vegas/branding",
         permanent: true,
       },
     ];

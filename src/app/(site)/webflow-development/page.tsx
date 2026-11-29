@@ -1,20 +1,8 @@
-import ServiceStylePage from "@/components/ServiceStylePage";
-import { getWebflowPageSeo } from "@/lib/webflow-page-seo";
+import LandingPageView, { landingMetadata } from "@/components/LandingPageView";
+import { WEBFLOW_PAGE } from "@/data/services";
 
-const { page, metadata, jsonLd } = getWebflowPageSeo(
-  "webflow-development.html",
-  "/webflow-development",
-  { serviceType: "Webflow Development" }
-);
-
-export { metadata };
+export const metadata = landingMetadata(WEBFLOW_PAGE);
 
 export default function Page() {
-  return (
-    <ServiceStylePage
-      html={page.content}
-      ctaHeadline="Let's Build Your Webflow Site Right."
-      jsonLd={jsonLd}
-    />
-  );
+  return <LandingPageView page={WEBFLOW_PAGE} />;
 }

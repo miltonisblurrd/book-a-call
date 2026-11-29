@@ -7,27 +7,25 @@ titleTag: "Start Small Before a Full Project"
 metaDescription: "Start with a focused sprint or audit before a full build. BLURRD Studio uses low-risk entry points to clarify direction and build momentum."
 ---
 
-Yes — and I recommend it often. Starting with a focused sprint or audit is the fastest way to clarify direction before committing to a full branding, design, or development engagement. You get real output, real feedback, and a clearer picture of what the bigger project actually needs.
+Yes — and we recommend it. Most clients start with one piece: a brand, a website, or one part of the system. Then we add the rest when it earns its keep.
 
 ## Good entry points
 
-**Brand audit or positioning sprint**
-- Review your current identity, messaging, and competitive gap
-- Deliver a prioritized list of what to fix first
-- Decide whether you need a refresh or a full rebrand
+**Free website audit**
+- Brand, leads, search, and what happens after the form
+- Back within 24 hours
+- Often the door into an Operations Walkthrough
 
-**Design sprint on one flow**
-- Redesign onboarding, checkout, or a key dashboard view
-- Test the new direction before scaling across the product
-- Build confidence with stakeholders and users
+**Brand or website first**
+- Fix how the company shows up and how leads come in
+- Then connect the operations behind those leads
 
-**Technical discovery or prototype**
-- Scope integrations, API requirements, and stack decisions
-- Ship a working prototype or landing page in one sprint
-- De-risk the full build with working code, not slides
+**Operations Walkthrough**
+- Map how a job moves through the business
+- Keep a written plan; fee credited toward the system build
 
 ## Why this works
 
-Small starts reduce risk, create momentum, and give both of us a chance to confirm the fit before a larger commitment. You are never locked into a path you have not tested.
+You are never locked into a path you have not tested. We stay on after launch as the same team, so the first piece is a foundation — not a throwaway.
 
-Want to find the right entry point? [Book a call](/book-a-call) and we can scope a sprint that matches where you are right now.
+[Book a call](/book-a-call) or [request a free audit](/audit).

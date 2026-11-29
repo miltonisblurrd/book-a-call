@@ -17,8 +17,8 @@ export default function Sidebar({ selectedSlot }: SidebarProps) {
         </p>
         <h2 className="text-xl font-bold text-white">Intro Call</h2>
         <p className="text-sm mt-2 leading-relaxed" style={{ color: "rgba(255,255,255,0.65)" }}>
-          An intro call to discuss your project scope, timeline, and what
-          working together could look like.
+          Fifteen minutes on how a job moves through your business — and where
+          brand, website, or a custom system can help.
         </p>
       </div>
 

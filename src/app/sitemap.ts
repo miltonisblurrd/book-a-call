@@ -4,31 +4,32 @@ import {
   getAllFaqs,
   getPublishedPosts,
 } from "@/lib/content";
+import { INDUSTRY_SLUGS } from "@/data/industries";
+import { OS_MODULE_LINKS, osModuleHref } from "@/data/operating-systems";
 
 const staticRoutes = [
   "",
   "/about",
+  "/audit",
   "/services",
   "/services/branding",
-  "/services/design",
-  "/services/development",
+  "/services/websites",
+  "/services/operating-systems",
+  ...OS_MODULE_LINKS.map((m) => osModuleHref(m.slug)),
   "/services/ongoing-support",
+  "/industries",
+  ...INDUSTRY_SLUGS.map((slug) => `/industries/${slug}`),
   "/las-vegas/branding",
   "/las-vegas/design",
   "/las-vegas/development",
+  "/seo",
+  "/webflow-development",
+  "/shopify-development",
   "/blog",
   "/faqs",
   "/book-a-call",
   "/terms-of-service",
   "/privacy",
-  "/blurrd-studio-advantages",
-  "/seo",
-  "/shopify-development",
-  "/webflow-development",
-  "/mobile-apps-games",
-  "/nfts",
-  "/self-service-project-request",
-  "/artists",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

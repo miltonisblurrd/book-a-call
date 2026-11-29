@@ -95,8 +95,8 @@ export default function ConfirmationScreen({ booking }: ConfirmationScreenProps)
         </h2>
         <p className="text-[#003399]/60 text-sm max-w-xs mx-auto">
           A Google Calendar invite has been sent to{" "}
-          <strong className="text-[#003399]">{booking.email}</strong>. I&apos;m
-          looking forward to chatting.
+          <strong className="text-[#003399]">{booking.email}</strong>. We&apos;re
+          looking forward to the call.
         </p>
       </div>
 

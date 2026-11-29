@@ -1098,6 +1098,39 @@ body.work-overlay-open .body-wrapper > :not([data-work-section]) {
   transform: none !important;
 }
 
+.testimonials-mask {
+  overflow: hidden;
+  width: 100%;
+  height: 300px;
+  position: relative;
+}
+
+.testimonials-track {
+  display: flex;
+  height: 100%;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.testimonials-slide {
+  flex: 0 0 auto;
+  height: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.testimonials-slider .left-arrow,
+.testimonials-slider .right-arrow {
+  position: absolute;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  z-index: 5;
+}
+
 .testimonials-slider .slider-reviews.w-slide {
   position: absolute;
   top: 0;

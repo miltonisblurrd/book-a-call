@@ -25,7 +25,7 @@ export default function GlowCode() {
     const RADIUS = isSmall ? 16 : 20;
     const CELL_SIZE = isSmall ? 18 : 22;
     const COLOR_ON = "#3BF8FB";
-    const COLOR_OFF = "#EDEDED";
+    const COLOR_OFF = "#F4F3F0";
     const GLOW_ON_SPEED = 0.85;
     const GLOW_OFF_SPEED = 0.22;
     const MIN_ACTIVE_GLOW = 0.01;

@@ -1,73 +1,48 @@
-import BookingFlow from "@/components/booking/BookingFlow";
+import CloseCta from "@/components/CloseCta";
+import ComparisonChart from "@/components/ComparisonChart";
+import FeaturedWork from "@/components/FeaturedWork";
+import HomeFeaturedFaqs from "@/components/HomeFeaturedFaqs";
+import HomepageHero from "@/components/HomepageHero";
 import JsonLd from "@/components/JsonLd";
+import StudioStats from "@/components/StudioStats";
+import TeamSection from "@/components/TeamSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
-import WebflowContent from "@/components/WebflowContent";
-import { extractHomepageHero } from "@/lib/extract-homepage-hero";
-import { getWebflowPage } from "@/lib/get-webflow-page";
-import { localBusinessSchema, buildPageMetadata } from "@/lib/seo";
+import WhatWeBuild from "@/components/WhatWeBuild";
+import { buildPageMetadata, localBusinessSchema } from "@/lib/seo";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "BLURRD Studio — Coming Soon | Rebrand in Progress",
+  title: "BLURRD Studio | Brand, Website & Operating Systems for Service Businesses",
   description:
-    "BLURRD Studio is undergoing a rebrand. Text Milton at 702-677-8392 or book a 15-minute call while the new site comes together.",
+    "BLURRD builds brands, websites, and custom operating systems for service, construction, and logistics companies. Start with a free website audit.",
   path: "/",
 });
 
 const jsonLd = [localBusinessSchema()];
 
 export default function Page() {
-  const page = getWebflowPage("index.html");
-  const heroHtml = extractHomepageHero(page.content);
-
   return (
     <>
       <JsonLd data={jsonLd} />
-      <WebflowContent html={heroHtml} depth={page.depth} />
-      <TestimonialsSection />
-
-      <section className="section u-pt-0">
-        <div className="container">
-          <div className="wrapper-orange">
-            <h2 className="h2">Coming Soon</h2>
-          </div>
-          <div className="wrapper-blue">
-            <div className="wrapper-blue-header u-p-20-around">
-              <div className="wrapper-header u-mb-0">
-                <p className="text-paragraph u-extra-bold u-text-white u-mb-0">
-                  A rebrand is in progress
-                </p>
-              </div>
-            </div>
-            <div className="u-p-20-around">
-              <p className="text-paragraph u-text-gray">
-                I&apos;m refreshing the BLURRD Studio brand and site. The work
-                continues—reach out anytime while the new experience comes
-                online.
-              </p>
-              <p className="text-paragraph u-text-gray u-mt-2">
-                Prefer text?{" "}
-                <a
-                  href="sms:+17026778392"
-                  className="u-extra-bold"
-                  style={{ color: "#003399" }}
-                >
-                  Text me: 702-677-8392
-                </a>
-              </p>
-              <p className="text-paragraph u-text-gray u-mt-2">
-                Or book a 15-minute intro call below.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="section u-pt-0">
-        <div className="container">
-          <BookingFlow embedded />
-        </div>
-      </section>
+      <HomepageHero />
+      <div className="home-rule" />
+      <WhatWeBuild />
+      <div className="home-rule" />
+      <StudioStats />
+      <div className="home-rule" />
+      <div id="work">
+        <FeaturedWork />
+      </div>
+      <div className="home-rule" />
+      <ComparisonChart />
+      <div className="home-rule" />
+      <TestimonialsSection businessOnly />
+      <div className="home-rule" />
+      <TeamSection />
+      <div className="home-rule" />
+      <HomeFeaturedFaqs />
+      <div className="home-rule" />
+      <CloseCta />
     </>
   );
 }

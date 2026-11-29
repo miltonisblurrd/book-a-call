@@ -1,33 +1,22 @@
 ---
 title: "What is the typical investment for branding, design, or development?"
-description: "Clear ranges, no mystery pricing."
+description: "Projects from $7,500, scoped on a call."
 category: "Pricing Engagements"
 categorySlug: "pricing-engagements"
 titleTag: "Pricing: Typical Investment Ranges"
-metaDescription: "Most BLURRD Studio projects range from $10k to $50k based on scope and complexity. Pricing is outcome-based with a right-sized path after discovery."
+metaDescription: "BLURRD Studio projects start from $7,500. Brand, website, and operating system work are scoped on a call. System work starts with an Operations Walkthrough credited to the build."
 ---
 
-Most projects land between **$10k and $50k** depending on scope, complexity, and timeline. I price based on outcomes and deliverables — not vague hourly guesses — and recommend a right-sized path after a short discovery conversation.
+Projects start from **$7,500**. The final number depends on whether you need brand, website, an operating system, or a combination.
 
-## Typical ranges by service
+## How we scope it
 
-**Branding**
-- Brand refresh or positioning sprint: lower end of the range
-- Full identity system with guidelines and assets: mid to upper range
-- Enterprise rebrand with multi-product rollout: upper range
+We price based on outcomes and deliverables — not vague hourly guesses. After a short intro call (or an Operations Walkthrough for system work), you get a clear proposal.
 
-**Design**
-- Single flow redesign: lower end
-- MVP product UI with key screens and handoff: mid range
-- Full product redesign with design system: upper range
-
-**Development**
-- Marketing site or landing page build: lower to mid range
-- Web app with integrations and CMS: mid to upper range
-- Complex product rebuild or multi-sprint engagement: upper range
+**Brand and website** usually go from the call to a proposal. **Operating system** work starts with an Operations Walkthrough ($1,500–$2,500 depending on company size). That fee is credited toward your system build.
 
 ## What drives the number
 
-Screen count, integration complexity, number of stakeholders, and whether you are building new or rebuilding existing all affect the final scope. You do not need a perfect brief to get a useful estimate.
+Number of pages or workflows, integrations (Stripe, QuickBooks, ads, CRM), how many roles use the system, and whether we are building new or replacing tools you already have.
 
-[Book a call](/book-a-call) for a scoped recommendation based on your goals, timeline, and budget.
+[Book a call](/book-a-call) for a scoped recommendation, or start with a [free website audit](/audit).

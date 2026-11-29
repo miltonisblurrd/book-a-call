@@ -4,17 +4,19 @@ import Link from "next/link";
 type FaqCardGridProps = {
   faqs: ContentItem[];
   heading?: string;
+  wide?: boolean;
 };
 
 export default function FaqCardGrid({
   faqs,
   heading = "Frequently Asked Questions",
+  wide = false,
 }: FaqCardGridProps) {
   if (faqs.length === 0) return null;
 
   return (
-    <section className="section u-pt-0">
-      <div className="container">
+    <section className={`section u-pt-0${wide ? " home-band" : ""}`}>
+      <div className={`container${wide ? " home" : ""}`}>
         <div className="wrapper-orange">
           <h2 className="h2">{heading}</h2>
         </div>

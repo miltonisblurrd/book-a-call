@@ -122,6 +122,24 @@ export default function BookingFlow({ embedded = false }: BookingFlowProps) {
       }
     >
       <div className="w-full max-w-5xl">
+        {step !== "confirmation" ? (
+          <div className="mb-6 text-center">
+            <div className="flex items-center justify-center gap-6 mb-4">
+              <img src="/images/awards/future-50.png" alt="Future 50" className="h-16 w-16 object-contain" />
+              <img src="/images/awards/inc-5000.png" alt="Inc. 5000" className="h-16 w-16 object-contain" />
+              <img src="/images/awards/fast-50.png" alt="Fast 50" className="h-16 w-16 object-contain" />
+            </div>
+            <p className="text-xs font-medium mb-3" style={{ color: NAVY }}>
+              Trusted by companies at this level in their industry
+            </p>
+            <div className="flex items-center justify-center gap-8 flex-wrap">
+              <img src="/images/clients/rakuten.png" alt="Rakuten" className="h-7 w-auto object-contain" />
+              <img src="/images/clients/mgm.png" alt="MGM Resorts" className="h-7 w-auto object-contain" />
+              <img src="/images/clients/elk.png" alt="Elk" className="h-9 w-auto object-contain" />
+              <img src="/images/clients/prcl.png" alt="PRCL World" className="h-auto w-[142px] object-contain" />
+            </div>
+          </div>
+        ) : null}
 
         {step === "confirmation" && confirmedBooking ? (
           <div>
@@ -141,7 +159,7 @@ export default function BookingFlow({ embedded = false }: BookingFlowProps) {
                 Let&apos;s Chat!
               </h1>
               <p className="text-sm mt-0.5 font-medium" style={{ color: NAVY, opacity: 0.75 }}>
-                Walk me through what you&apos;re building. I will outline how I can help.
+                Walk us through how your business runs. We&apos;ll outline where we can help.
               </p>
             </div>
 

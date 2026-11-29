@@ -1,3 +1,4 @@
+import AuditBanner from "@/components/AuditBanner";
 import JsonLd from "@/components/JsonLd";
 import Footer from "@/components/Footer";
 import GlowCode from "@/components/GlowCode";
@@ -15,6 +16,7 @@ export default function SiteLayout({
     <>
       <JsonLd data={[organizationSchema(), websiteSchema()]} />
       <div className="page-wrapper code">
+        <AuditBanner />
         <Navigation />
         <main className="body-wrapper code">
           {children}

@@ -130,18 +130,15 @@ export default async function BlogPostPage({ params }: Props) {
             className="iimage-reviews u-text-center"
           />
           <h1 className="h1 u-text-center u-mt-2">
-            <strong className="bold-text">Let&apos;s Build to Scale.</strong>
+            <strong className="bold-text">Your business outgrew the spreadsheet.</strong>
           </h1>
           <div className="wrapper-buttons u-mt-2 u-text-center">
             <Link href="/book-a-call" className="btn u-mr-2 w-button">
-              Book a 15 Min. Call
+              Start a Project
             </Link>
-            <a
-              href="mailto:milton@Blurrdstudio.com?subject=Question%20for%20Milton%20at%20BLURRD%20studio"
-              className="btn white w-button"
-            >
-              Send Me An Email
-            </a>
+            <Link href="/audit" className="btn white w-button">
+              Get a Free Audit
+            </Link>
           </div>
         </div>
       </section>

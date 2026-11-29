@@ -27,8 +27,8 @@ export default function BlogArticleExplorer({ articles }: BlogArticleExplorerPro
   }, [articles, category, query, sort]);
 
   return (
-    <section className="section u-p-40-hero">
-      <div className="container">
+    <section className="section u-p-40-hero home-band">
+      <div className="container home">
         <div className="wrapper-orange">
           <h2 className="h2">Articles</h2>
         </div>
@@ -93,11 +93,11 @@ export default function BlogArticleExplorer({ articles }: BlogArticleExplorerPro
             </p>
           </div>
         ) : (
-          <div role="list" className="grid-3 u-p-0">
+          <div role="list" className="grid-3 u-p-0 blog-cards">
             {filteredArticles.map((post) => (
               <article key={post.slug} className="wrapper-article">
                 {post.category && (
-                  <div className="text-paragraph-article-header">{post.category}</div>
+                  <div className="text-paragraph-article-header blog-card-category">{post.category}</div>
                 )}
                 <h3 className="text-paragraph-article-header">{post.title}</h3>
                 <p className="text-paragraph-article-body">{post.description}</p>

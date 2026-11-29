@@ -1,3 +1,5 @@
+import ClickSound from "@/components/ClickSound";
+import CookieConsent from "@/components/CookieConsent";
 import type { Metadata } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans, JetBrains_Mono, Nunito } from "next/font/google";
 import Script from "next/script";
@@ -30,11 +32,12 @@ const nunito = Nunito({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.blurrdstudio.com"),
   title: {
-    default: "BLURRD Studio | Website Design & Development",
+    default:
+      "BLURRD Studio | Brand, Website & Operating Systems for Service Businesses",
     template: "%s | BLURRD Studio",
   },
   description:
-    "We translate research into creative solutions crafting from start to finish thoughtful brands, apps, websites, and interfaces that bring results.",
+    "BLURRD builds brands, websites, and custom operating systems for service, construction, and logistics companies.",
 };
 
 export default function RootLayout({
@@ -52,19 +55,26 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/images/webclip.png" />
       </head>
       <body>
+        <ClickSound />
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=UA-150386202-1"
+          src="https://www.googletagmanager.com/gtag/js?id=G-GDFV1NKNKZ"
           strategy="afterInteractive"
         />
-        <Script id="ga-init" strategy="afterInteractive">
+        <Script id="ga-init" strategy="beforeInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
+            gtag('consent', 'default', {
+              analytics_storage: 'denied',
+              ad_storage: 'denied',
+              ad_user_data: 'denied',
+              ad_personalization: 'denied'
+            });
             gtag('js', new Date());
-            gtag('config', 'UA-150386202-1');
+            gtag('config', 'G-GDFV1NKNKZ');
           `}
         </Script>
-        {children}
+        <CookieConsent>{children}</CookieConsent>
       </body>
     </html>
   );

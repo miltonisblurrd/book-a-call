@@ -72,10 +72,7 @@ export default async function FaqDetailPage({ params }: Props) {
         </div>
       </section>
       <RelatedFaqs currentSlug={faq.slug} />
-      <PageCta
-        headline="Still Have Questions? I'll Provide Clarity."
-        emailOnly
-      />
+      <PageCta headline="Still have questions? Let's talk." />
     </>
   );
 }

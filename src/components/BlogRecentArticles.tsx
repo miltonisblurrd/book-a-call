@@ -10,11 +10,11 @@ export default function BlogRecentArticles({ posts }: BlogRecentArticlesProps) {
 
   return (
     <section className="section u-pt-0">
-      <div className="container">
+      <div className="container home">
         <div className="wrapper-orange">
           <h2 className="h2">Recent Articles</h2>
         </div>
-        <div className="grid-3 u-p-0">
+        <div className="grid-3 u-p-0 blog-cards">
           {posts.map((post) => (
             <ArticleCard
               key={post.slug}

@@ -1,20 +1,8 @@
-import JsonLd from "@/components/JsonLd";
-import WebflowContent from "@/components/WebflowContent";
-import { getWebflowPageSeo } from "@/lib/webflow-page-seo";
+import LandingPageView, { landingMetadata } from "@/components/LandingPageView";
+import { ONGOING_SUPPORT } from "@/data/services";
 
-const { page, metadata, jsonLd } = getWebflowPageSeo(
-  "services/ongoing-support.html",
-  "/services/ongoing-support",
-  { serviceType: "Website Support" }
-);
-
-export { metadata };
+export const metadata = landingMetadata(ONGOING_SUPPORT);
 
 export default function Page() {
-  return (
-    <>
-      {jsonLd.length > 0 ? <JsonLd data={jsonLd} /> : null}
-      <WebflowContent html={page.content} depth={1} />
-    </>
-  );
+  return <LandingPageView page={ONGOING_SUPPORT} />;
 }

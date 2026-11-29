@@ -47,6 +47,41 @@ export async function sendBookingEmail(booking: BookingPayload): Promise<void> {
   });
 }
 
+export type AuditRequest = {
+  name: string;
+  company: string;
+  website: string;
+  email: string;
+  frustration?: string;
+};
+
+export async function sendAuditEmail(request: AuditRequest): Promise<void> {
+  const resend = getResend();
+
+  const htmlBody = `
+    <div style="font-family: system-ui, sans-serif; max-width: 600px; margin: 0 auto; padding: 32px; background: #ffffff; border-radius: 12px;">
+      <h1 style="font-size: 24px; font-weight: 700; color: #111111; margin-bottom: 4px;">New Free Website Audit Request</h1>
+      <p style="font-size: 14px; color: #6b7280; margin-bottom: 32px;">Respond within 24 hours.</p>
+
+      <table style="width: 100%; border-collapse: collapse;">
+        ${row("Name", request.name)}
+        ${row("Company", request.company)}
+        ${row("Email", `<a href="mailto:${request.email}" style="color: #111111;">${request.email}</a>`)}
+        ${row("Website", `<a href="${request.website}" style="color: #111111;">${request.website}</a>`)}
+        ${row("What's frustrating", request.frustration || "—")}
+      </table>
+    </div>
+  `;
+
+  await resend.emails.send({
+    from: "Website Audit <onboarding@resend.dev>",
+    to: process.env.YOUR_EMAIL!,
+    replyTo: request.email,
+    subject: `Free audit request: ${request.company}`,
+    html: htmlBody,
+  });
+}
+
 function row(label: string, value: string): string {
   return `
     <tr>

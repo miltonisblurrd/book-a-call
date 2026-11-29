@@ -141,11 +141,11 @@ export function getFaqBySlug(slug: string) {
 }
 
 const FEATURED_FAQ_SLUGS = [
-  "do-you-recommend-shopify-hydrogen-for-ecommerce",
-  "when-should-i-choose-next-js-for-a-project",
-  "what-factors-increase-the-cost-of-a-web-or-product-build",
-  "do-you-offer-sprint-pricing-for-fast-deliverables",
-  "how-do-you-keep-a-boutique-process-high-touch-without-too-many-meetings",
+  "who-do-you-work-with",
+  "do-you-offer-a-free-website-audit",
+  "what-is-an-operations-walkthrough",
+  "what-does-a-project-typically-cost",
+  "can-i-start-small-before-committing-to-a-bigger-project",
   "do-you-provide-weekly-updates-during-a-build",
 ] as const;
 

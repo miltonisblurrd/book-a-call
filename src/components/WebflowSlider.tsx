@@ -13,20 +13,7 @@ function getWrappedIndex(index: number, length: number, infinite: boolean) {
   return Math.max(0, Math.min(length - 1, index));
 }
 
-function getSlideDirection(
-  from: number,
-  to: number,
-  length: number,
-  infinite: boolean
-) {
-  if (!infinite) return to > from ? 1 : -1;
-
-  const forward = (to - from + length) % length;
-  const backward = (from - to + length) % length;
-  return forward <= backward ? 1 : -1;
-}
-
-/** Testimonials: each card slides over the previous one, clipped inside the mask */
+/** Testimonials sit in a row and slide one card at a time. */
 function initReviewSlider(
   slider: HTMLElement,
   mask: HTMLElement,
@@ -36,7 +23,6 @@ function initReviewSlider(
 ) {
   let currentIndex = 0;
   let destroyed = false;
-  let transitionTimer: ReturnType<typeof setTimeout> | undefined;
 
   const prevBtn = slider.querySelector<HTMLElement>(".w-slider-arrow-left");
   const nextBtn = slider.querySelector<HTMLElement>(".w-slider-arrow-right");
@@ -78,20 +64,22 @@ function initReviewSlider(
     mask.style.height = `${REVIEW_SLIDER_HEIGHT}px`;
   };
 
-  const restSlide = (slide: HTMLElement, index: number) => {
-    if (index === currentIndex) {
-      slide.style.visibility = "visible";
-      slide.style.zIndex = "2";
-      slide.style.transform = "translate3d(0, 0, 0)";
-      return;
-    }
+  const offsetFor = (index: number, from: number) => {
+    let offset = index - from;
+    if (!infinite) return offset;
+    if (offset > slides.length / 2) offset -= slides.length;
+    if (offset < -slides.length / 2) offset += slides.length;
+    return offset;
+  };
 
-    slide.style.visibility = "hidden";
-    slide.style.zIndex = "1";
-    slide.style.transform =
-      index < currentIndex
-        ? "translate3d(-100%, 0, 0)"
-        : "translate3d(100%, 0, 0)";
+  const placeSlides = (from: number, animate: boolean) => {
+    const transition = animate ? `transform ${duration}ms ease` : "none";
+    slides.forEach((slide, index) => {
+      slide.style.visibility = "visible";
+      slide.style.zIndex = "1";
+      slide.style.transition = transition;
+      slide.style.transform = `translate3d(${offsetFor(index, from) * 100}%, 0, 0)`;
+    });
   };
 
   const showIndex = (index: number, animate = true) => {
@@ -99,77 +87,27 @@ function initReviewSlider(
 
     const nextIndex = getWrappedIndex(index, slides.length, infinite);
     if (nextIndex === currentIndex && animate) return;
-    if (slider.clientWidth === 0) return;
 
     layout();
+    syncHeight();
 
-    if (nextIndex === currentIndex) {
-      slides.forEach((slide, i) => restSlide(slide, i));
+    if (!animate || nextIndex === currentIndex || slider.clientWidth === 0) {
+      currentIndex = nextIndex;
+      placeSlides(currentIndex, false);
       syncPrevStyle();
-      syncHeight();
       return;
     }
 
-    const prevIndex = currentIndex;
-    const direction = getSlideDirection(
-      prevIndex,
-      nextIndex,
-      slides.length,
-      infinite
-    );
-    const outgoing = slides[prevIndex];
-    const incoming = slides[nextIndex];
-    const transition = animate ? `transform ${duration}ms ease` : "none";
-
-    slides.forEach((slide, i) => {
-      slide.style.transition = "none";
-
-      if (i === prevIndex) {
-        slide.style.visibility = "visible";
-        slide.style.zIndex = "2";
-        slide.style.transform = "translate3d(0, 0, 0)";
-        return;
-      }
-
-      if (i === nextIndex) {
-        slide.style.visibility = "visible";
-        slide.style.zIndex = "3";
-        slide.style.transform =
-          direction > 0
-            ? "translate3d(100%, 0, 0)"
-            : "translate3d(-100%, 0, 0)";
-        return;
-      }
-
-      slide.style.visibility = "hidden";
-      slide.style.zIndex = "1";
-    });
-
-    syncHeight();
+    placeSlides(currentIndex, false);
     currentIndex = nextIndex;
     syncPrevStyle();
 
-    if (!animate) {
-      slides.forEach((slide, i) => restSlide(slide, i));
-      syncHeight();
-      return;
-    }
-
     requestAnimationFrame(() => {
-      outgoing.style.transition = transition;
-      incoming.style.transition = transition;
-      outgoing.style.transform =
-        direction > 0
-          ? "translate3d(-100%, 0, 0)"
-          : "translate3d(100%, 0, 0)";
-      incoming.style.transform = "translate3d(0, 0, 0)";
+      requestAnimationFrame(() => {
+        if (destroyed) return;
+        placeSlides(currentIndex, true);
+      });
     });
-
-    if (transitionTimer) clearTimeout(transitionTimer);
-    transitionTimer = setTimeout(() => {
-      slides.forEach((slide, i) => restSlide(slide, i));
-      syncHeight();
-    }, duration);
   };
 
   const onPrev = (event: Event) => {
@@ -190,17 +128,20 @@ function initReviewSlider(
   const onResize = () => showIndex(currentIndex, false);
   window.addEventListener("resize", onResize);
 
-  const runInitialLayout = () => showIndex(0, false);
+  let attempts = 0;
+  const runInitialLayout = () => {
+    if (destroyed) return;
+    if (slider.clientWidth === 0 && attempts < 30) {
+      attempts += 1;
+      requestAnimationFrame(runInitialLayout);
+      return;
+    }
+    showIndex(0, false);
+  };
   runInitialLayout();
-
-  if (slider.clientWidth === 0) {
-    requestAnimationFrame(runInitialLayout);
-    requestAnimationFrame(() => requestAnimationFrame(runInitialLayout));
-  }
 
   return () => {
     destroyed = true;
-    if (transitionTimer) clearTimeout(transitionTimer);
     prevBtn?.removeEventListener("click", onPrev);
     nextBtn?.removeEventListener("click", onNext);
     window.removeEventListener("resize", onResize);

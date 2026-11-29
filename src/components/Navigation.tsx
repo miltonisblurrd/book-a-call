@@ -5,14 +5,23 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const SERVICE_LINKS = [
-  { href: "/services/branding", label: "Brand Identity & Kits" },
-  { href: "/services/design", label: "Web & Product Design" },
-  { href: "/services/development", label: "Web & Product Development" },
+  { href: "/services/branding", label: "Branding" },
+  { href: "/services/websites", label: "Website/Landing Pages" },
+  { href: "/services/operating-systems", label: "Operating Systems" },
+] as const;
+
+const INDUSTRY_LINKS = [
+  { href: "/industries/closets", label: "Closet companies" },
+  { href: "/industries/hvac", label: "HVAC" },
+  { href: "/industries/plumbing", label: "Plumbing" },
+  { href: "/industries/construction", label: "Construction" },
+  { href: "/industries/logistics", label: "Logistics" },
 ] as const;
 
 export default function Navigation() {
   const pathname = usePathname();
   const [servicesOpen, setServicesOpen] = useState(false);
+  const [industriesOpen, setIndustriesOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const isActive = (href: string) =>
@@ -21,12 +30,11 @@ export default function Navigation() {
       : pathname === href || pathname.startsWith(`${href}/`);
 
   const isServicesActive = isActive("/services");
-  const isAboutPage = pathname === "/about";
-  const containerClass = isAboutPage ? "container about" : "container";
-
+  const isIndustriesActive = isActive("/industries");
   useEffect(() => {
     setMobileOpen(false);
     setServicesOpen(false);
+    setIndustriesOpen(false);
   }, [pathname]);
 
   useEffect(() => {
@@ -37,18 +45,9 @@ export default function Navigation() {
   return (
     <nav className="nav-master">
       <div className="nav-top">
-        <div className={containerClass}>
+        <div className="container home">
           <div className="wrapper-header nav-top-row">
             <Link href="/" className="nav-brand-link" aria-label="BLURRD Studio home">
-              <img
-                sizes="(max-width: 1170px) 100vw, 1170px"
-                srcSet="/images/IMG_6481-p-500.jpg 500w, /images/IMG_6481-p-800.jpg 800w, /images/IMG_6481-p-1080.jpg 1080w, /images/IMG_6481.jpg 1170w"
-                alt="Blurrd's Blurry Selfie"
-                loading="eager"
-                src="/images/IMG_6481.jpg"
-                className="image-header"
-              />
-              <div className="line-divider-vertical u-bg-white" />
               <div
                 className="image-blurrd"
                 data-rive-url="/logo.riv"
@@ -82,7 +81,7 @@ export default function Navigation() {
       </div>
 
       <div className="nav-bottom nav-bottom-desktop">
-        <div className={containerClass}>
+        <div className="container home">
           <div className="grid-navigation">
             <Link
               id="w-node-dd165d71-daff-afae-de91-3b451ed6c7e0-1ed6c7d6"
@@ -119,6 +118,38 @@ export default function Navigation() {
                     href={link.href}
                     aria-current={pathname === link.href ? "page" : undefined}
                     className={`h2 u-underline-none u-mb-1${pathname === link.href ? " w--current" : ""}`}
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </nav>
+            </div>
+            <div
+              className={`link-nav u-border-left-none w-dropdown${industriesOpen ? " w--open" : ""}${isIndustriesActive ? " w--current" : ""}`}
+              onMouseEnter={() => setIndustriesOpen(true)}
+              onMouseLeave={() => setIndustriesOpen(false)}
+            >
+              <div
+                className="dropdown-toggle w-dropdown-toggle"
+                onClick={() => setIndustriesOpen((v) => !v)}
+              >
+                <div className="icon-nav-dropdown w-icon-dropdown-toggle" />
+                <Link
+                  href="/industries"
+                  className="h2"
+                  onClick={(event) => event.stopPropagation()}
+                >
+                  Industries
+                </Link>
+              </div>
+              <nav
+                className={`dropdown-list w-dropdown-list${industriesOpen ? " w--open" : ""}`}
+              >
+                {INDUSTRY_LINKS.map((link) => (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    className="h2 u-underline-none u-mb-1"
                   >
                     {link.label}
                   </Link>
@@ -169,6 +200,17 @@ export default function Navigation() {
             </Link>
           ))}
           <Link
+            href="/industries"
+            className={isIndustriesActive ? "is-active" : undefined}
+          >
+            Industries
+          </Link>
+          {INDUSTRY_LINKS.map((link) => (
+            <Link key={link.href} href={link.href} className="mobile-nav-sublink">
+              {link.label}
+            </Link>
+          ))}
+          <Link
             href="/about"
             className={isActive("/about") ? "is-active" : undefined}
           >
@@ -182,7 +224,7 @@ export default function Navigation() {
           </Link>
           <Link href="/faqs">FAQs</Link>
           <Link href="/book-a-call" className="mobile-nav-cta">
-            Book a 15 Min. Call
+            Start a Project
           </Link>
         </div>
       </div>

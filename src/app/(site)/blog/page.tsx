@@ -1,14 +1,15 @@
 import BlogArticleExplorer from "@/components/BlogArticleExplorer";
 import JsonLd from "@/components/JsonLd";
+import PageHero from "@/components/PageHero";
 import { getPublishedPosts } from "@/lib/content";
 import { breadcrumbSchema, buildPageMetadata, collectionPageSchema } from "@/lib/seo";
-import Link from "next/link";
+import CloseCta from "@/components/CloseCta";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Words & Stuff | Blurrd Studio Blog",
+  title: "Blog: Branding, Websites & Software for Service Businesses | BLURRD",
   description:
-    "Explore articles, insights, and creative perspectives from Blurrd Studio on branding, design, development, and digital strategy.",
+    "Plain-language articles for owners of service, construction, and logistics companies on branding, websites, AI search, CRMs, and custom software.",
   path: "/blog",
 });
 
@@ -40,32 +41,16 @@ export default function BlogPage() {
   return (
     <>
       <JsonLd data={jsonLd} />
+      <PageHero
+        crumbs={[{ name: "Blog", path: "/blog" }]}
+        title="Plain answers for owners who run real businesses."
+        lead="Branding, websites, AI search, CRMs, and custom software, written for service, construction, and logistics companies."
+      />
+      <div className="home-rule" />
       <BlogArticleExplorer articles={articles} />
 
-      <section className="section u-p-40-hero">
-        <div className="container">
-          <img
-            loading="lazy"
-            src="/images/Group-47609-1.svg"
-            alt=""
-            className="iimage-reviews u-text-center"
-          />
-          <h2 className="h1 u-text-center u-mt-2">
-            <strong className="bold-text">Let&apos;s Build to Scale.</strong>
-          </h2>
-          <div className="wrapper-buttons u-mt-2 u-text-center">
-            <Link href="/book-a-call" className="btn u-mr-2 w-button">
-              Book a 15 Min. Call
-            </Link>
-            <a
-              href="mailto:milton@Blurrdstudio.com?subject=Question%20for%20Milton%20at%20BLURRD%20studio"
-              className="btn white w-button"
-            >
-              Send Me An Email
-            </a>
-          </div>
-        </div>
-      </section>
+      <div className="home-rule" />
+      <CloseCta />
     </>
   );
 }

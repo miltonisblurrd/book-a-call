@@ -1,6 +1,8 @@
 import CaseStudyTemplate from "@/components/CaseStudyTemplate";
+import FullCaseStudyView from "@/components/FullCaseStudyView";
 import JsonLd from "@/components/JsonLd";
 import { getAllCaseStudies, getCaseStudyBySlug } from "@/lib/content";
+import { getFullCaseStudy, getFullCaseStudySeo } from "@/lib/full-case-studies";
 import {
   articleSchema,
   breadcrumbSchema,
@@ -17,6 +19,17 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
+  const full = getFullCaseStudy(slug);
+  const seo = getFullCaseStudySeo(slug);
+  if (full && seo) {
+    return buildPageMetadata({
+      ...seo,
+      path: `/case-studies/${slug}`,
+      ogImage: full.card,
+      type: "article",
+    });
+  }
+
   const cs = getCaseStudyBySlug(slug);
   if (!cs) return {};
 
@@ -31,10 +44,35 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function CaseStudyPage({ params }: Props) {
   const { slug } = await params;
+  const path = `/case-studies/${slug}`;
+  const full = getFullCaseStudy(slug);
+  const seo = getFullCaseStudySeo(slug);
+
+  if (full && seo) {
+    return (
+      <>
+        <JsonLd
+          data={[
+            articleSchema({
+              title: full.headline,
+              description: seo.description,
+              path,
+              image: full.card,
+            }),
+            breadcrumbSchema([
+              { name: "Work", path: "/#work" },
+              { name: full.client, path },
+            ]),
+          ]}
+        />
+        <FullCaseStudyView cs={full} />
+      </>
+    );
+  }
+
   const cs = getCaseStudyBySlug(slug);
   if (!cs) notFound();
 
-  const path = `/case-studies/${slug}`;
   const jsonLd = [
     articleSchema({
       title: cs.title,
@@ -43,7 +81,7 @@ export default async function CaseStudyPage({ params }: Props) {
       image: cs.ogImage,
     }),
     breadcrumbSchema([
-      { name: "Case Studies", path: "/about" },
+      { name: "Work", path: "/#work" },
       { name: cs.client || cs.title, path },
     ]),
   ];
