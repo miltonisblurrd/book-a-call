@@ -31,7 +31,6 @@ const COLUMNS = [
       { label: "Inspired Closets", href: "/case-studies/inspired-closets" },
       { label: "How Much HVAC", href: "/case-studies/how-much" },
       { label: "ShipNetwork", href: "/case-studies/shipnetwork" },
-      { label: "Symphny", href: "/case-studies/symphny" },
     ],
   },
   {

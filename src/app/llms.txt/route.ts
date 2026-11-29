@@ -38,7 +38,6 @@ ${INDUSTRY_SLUGS.map((slug) => link(INDUSTRIES[slug].serviceName, INDUSTRIES[slu
 ${link("Inspired Closets", "/case-studies/inspired-closets", "Asked to build an AI dashboard, we built an entire operating system instead: CRM, scheduling, inventory and warehouse, designer and installer portals, payments, executive dashboards, and Meta Ads AI insights, used daily by 19 team members.")}
 ${link("How Much HVAC", "/case-studies/how-much", "Brand identity, website, and a custom operating system: CRM with automated replies, ad insights, a customer portal with Stripe payments, an installer portal, and QuickBooks.")}
 ${link("ShipNetwork", "/case-studies/shipnetwork", "Refreshed brand identity, marketing templates, and the redesign and Webflow rebuild of a 100+ page website for a national 3PL, structured for SEO, AEO, and GEO.")}
-${link("Symphny", "/case-studies/symphny", "Brand and website for an AI platform.")}
 
 ## Optional
 ${link("About", "/about", "The team and how we work.")}

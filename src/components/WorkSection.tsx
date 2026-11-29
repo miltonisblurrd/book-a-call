@@ -156,6 +156,22 @@ function WorkProjectThumbnail({
     };
   }, [active, project.hoverVideo]);
 
+  if (project.thumbnail.endsWith(".mp4")) {
+    return (
+      <video
+        src={project.thumbnail}
+        className={`${className} ${
+          project.thumbnail.includes("shipnetwork") ? "is-video-frame-ship" : "is-video-frame"
+        }`}
+        autoPlay
+        muted
+        loop
+        playsInline
+        aria-hidden="true"
+      />
+    );
+  }
+
   if (!project.hoverVideo) {
     return <img src={project.thumbnail} loading="lazy" alt="" className={className} />;
   }

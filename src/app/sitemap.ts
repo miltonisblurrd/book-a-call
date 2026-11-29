@@ -60,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
-  for (const cs of getAllCaseStudies()) {
+  for (const cs of getAllCaseStudies().filter((study) => study.slug !== "symphny")) {
     routes.push({
       url: `${base}/case-studies/${cs.slug}`,
       lastModified: new Date(),

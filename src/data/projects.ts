@@ -16,7 +16,7 @@ export const PROJECTS: Record<ProjectSlug, Project> = {
     outcome:
       "Asked for an AI dashboard. We built the operating system 19 people run the business on.",
     href: "/case-studies/inspired-closets",
-    image: "/images/Group-47629_1.avif",
+    image: "/case-studies/inspired-closets-thumb.mp4",
     tags: ["Brand", "Website", "Operating system"],
   },
   "how-much": {
@@ -25,7 +25,7 @@ export const PROJECTS: Record<ProjectSlug, Project> = {
     outcome:
       "Brand, website, and the platform behind it, from first inquiry to paid invoice.",
     href: "/case-studies/how-much",
-    image: "/images/Frame-47327-3_1.avif",
+    image: "/case-studies/how-much-thumb.mp4",
     tags: ["Brand", "Website", "Operating system"],
   },
   shipnetwork: {
@@ -34,7 +34,7 @@ export const PROJECTS: Record<ProjectSlug, Project> = {
     outcome:
       "Rebrand and a 100+ page site for a national 3PL, rebuilt for faster load times and AI discovery.",
     href: "/case-studies/shipnetwork",
-    image: "/images/snhero.png",
+    image: "/case-studies/shipnetwork-thumb.mp4",
     tags: ["Brand", "Website"],
   },
   symphny: {
@@ -52,5 +52,4 @@ export const FEATURED_PROJECTS: ProjectSlug[] = [
   "inspired-closets",
   "how-much",
   "shipnetwork",
-  "symphny",
 ];

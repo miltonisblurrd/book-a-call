@@ -174,7 +174,7 @@ export const WEBSITES: LandingPage = {
     { label: "CMS for services and blog" },
     { label: "Launch, redirects, and analytics" },
   ],
-  proof: ["shipnetwork", "how-much", "symphny"],
+  proof: ["shipnetwork", "how-much"],
   related: relatedServices("/services/websites"),
   faqs: [
     {

@@ -8,7 +8,6 @@ export type CaseStudyShowcase = {
 
 /** Flagship work — brand, product, and app engagements we lead with. */
 const SHOWCASE_ORDER = [
-  "symphny",
   "safefaces",
   "shipnetwork",
   "prcl-world",
@@ -33,12 +32,6 @@ const HIDDEN_FROM_SHOWCASE = new Set<string>([
 
 export const CASE_STUDY_SHOWCASE: CaseStudyShowcase[] = [
   {
-    slug: "symphny",
-    name: "Symphny",
-    thumbnail: "/images/20260411202416001.gif",
-    categories: ["Branding", "Product", "Website"],
-  },
-  {
     slug: "safefaces",
     name: "Safe Faces",
     thumbnail: "/images/Group-47654-1.jpg",
@@ -47,8 +40,7 @@ export const CASE_STUDY_SHOWCASE: CaseStudyShowcase[] = [
   {
     slug: "shipnetwork",
     name: "ShipNetwork",
-    thumbnail: "/images/Group-47629_1.avif",
-    thumbnailClass: "u-image-cover",
+    thumbnail: "/case-studies/shipnetwork-thumb.mp4",
     categories: ["Branding", "Product", "Website"],
   },
   {
@@ -84,7 +76,7 @@ export const CASE_STUDY_SHOWCASE: CaseStudyShowcase[] = [
   {
     slug: "how-much",
     name: "How Much",
-    thumbnail: "/images/Frame-47327-3_1.avif",
+    thumbnail: "/case-studies/how-much-thumb.mp4",
     categories: ["Branding", "Website"],
   },
   {

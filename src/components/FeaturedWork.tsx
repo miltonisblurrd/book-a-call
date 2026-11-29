@@ -28,8 +28,29 @@ export default function FeaturedWork({
                   : "project-spotlight-card"
               }
             >
-              <div className="project-spotlight-media">
-                <img src={project.image} alt={`${project.name} project`} loading="lazy" />
+              <div
+                className={
+                  project.image.endsWith(".mp4")
+                    ? `project-spotlight-media ${
+                        project.image.includes("shipnetwork")
+                          ? "is-video-frame-ship"
+                          : "is-video-frame"
+                      }`
+                    : "project-spotlight-media"
+                }
+              >
+                {project.image.endsWith(".mp4") ? (
+                  <video
+                    src={project.image}
+                    autoPlay
+                    muted
+                    loop
+                    playsInline
+                    aria-label={`${project.name} project`}
+                  />
+                ) : (
+                  <img src={project.image} alt={`${project.name} project`} loading="lazy" />
+                )}
               </div>
               <div className="project-spotlight-copy">
                 <h3 className="project-spotlight-title">{project.name}</h3>

@@ -28,7 +28,7 @@ function Block({ block }: { block: CaseStudyBlock }) {
 }
 
 export default function FullCaseStudyView({ cs }: { cs: FullCaseStudy }) {
-  const others = (["inspired-closets", "how-much", "shipnetwork", "symphny"] as ProjectSlug[]).filter(
+  const others = (["inspired-closets", "how-much", "shipnetwork"] as ProjectSlug[]).filter(
     (slug) => slug !== cs.slug
   );
   const midpoint = Math.ceil(cs.sections.length / 2);

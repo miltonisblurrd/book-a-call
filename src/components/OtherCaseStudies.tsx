@@ -27,12 +27,26 @@ function CaseStudyShowcaseCard({
               {item.name}
             </p>
           </div>
-          <img
-            src={item.thumbnail}
-            loading="lazy"
-            alt=""
-            className={`image-work-thumbnail${item.thumbnailClass ? ` ${item.thumbnailClass}` : ""}`}
-          />
+          {item.thumbnail.endsWith(".mp4") ? (
+            <video
+              src={item.thumbnail}
+              className={`image-work-thumbnail ${
+                item.thumbnail.includes("shipnetwork") ? "is-video-frame-ship" : "is-video-frame"
+              }${item.thumbnailClass ? ` ${item.thumbnailClass}` : ""}`}
+              autoPlay
+              muted
+              loop
+              playsInline
+              aria-hidden="true"
+            />
+          ) : (
+            <img
+              src={item.thumbnail}
+              loading="lazy"
+              alt=""
+              className={`image-work-thumbnail${item.thumbnailClass ? ` ${item.thumbnailClass}` : ""}`}
+            />
+          )}
         </div>
       </Link>
       {item.categories.map((category) => (
