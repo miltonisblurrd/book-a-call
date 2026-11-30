@@ -143,7 +143,7 @@ Same facts in all three. No hashtag blocks. No “excited to share.”
 
 ## The pattern
 
-Make it the day before it posts. The Make column is for the agent. Grok Bot messages you at 9:00 AM Pacific on that Make date with the two videos and the three captions. You review them and send changes. The Post column is when it goes out. It does not go out until you say so.
+Make it the day before it posts. Cursor creates the post at 9:00 AM Pacific on the Make date and commits the two videos and three captions. Grok Bot does not design and does not start the work. It only messages you when that commit is done, so you can review and send changes. The Post column is when it goes out. It does not go out until you say so.
 
 A company never appears two days in a row. The trade never does either. The screen type never repeats the next day.
 
