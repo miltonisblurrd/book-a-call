@@ -16,6 +16,13 @@ const INDUSTRY_LINKS = [
   { label: "Plumbing", href: "/industries/plumbing" },
   { label: "Construction", href: "/industries/construction" },
   { label: "Logistics", href: "/industries/logistics" },
+  { label: "eCommerce", href: "/industries/ecommerce" },
+  { label: "Social Media", href: "/industries/social-media" },
+  { label: "Blockchain/Web3", href: "/industries/blockchain" },
+  { label: "Startups", href: "/industries/startups" },
+  { label: "SaaS", href: "/industries/saas" },
+  { label: "Non-Profit", href: "/industries/nonprofit" },
+  { label: "Marketplace", href: "/industries/marketplace" },
 ];
 
 export const relatedServices = (exclude: string) => ({

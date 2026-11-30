@@ -16,6 +16,13 @@ const INDUSTRY_LINKS = [
   { href: "/industries/plumbing", label: "Plumbing" },
   { href: "/industries/construction", label: "Construction" },
   { href: "/industries/logistics", label: "Logistics" },
+  { href: "/industries/ecommerce", label: "eCommerce" },
+  { href: "/industries/social-media", label: "Social Media" },
+  { href: "/industries/blockchain", label: "Blockchain/Web3" },
+  { href: "/industries/startups", label: "Startups" },
+  { href: "/industries/saas", label: "SaaS" },
+  { href: "/industries/nonprofit", label: "Non-Profit" },
+  { href: "/industries/marketplace", label: "Marketplace" },
 ] as const;
 
 export default function Navigation() {

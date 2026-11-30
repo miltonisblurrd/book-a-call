@@ -1696,9 +1696,26 @@ blockquote {
 }
 .site-footer-grid {
   display: grid;
-  grid-template-columns: 1.15fr repeat(5, minmax(0, 1fr));
+  grid-template-columns: minmax(140px, 180px) repeat(5, minmax(0, 1fr));
   gap: 28px 16px;
   align-items: start;
+}
+.site-footer-bottom {
+  grid-column: 2 / -1;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 28px 16px;
+  align-items: start;
+}
+.site-footer-industries {
+  grid-column: span 2;
+}
+.site-footer-industries .site-footer-links {
+  columns: 2;
+  column-gap: 16px;
+}
+.site-footer-industries .site-footer-links li {
+  break-inside: avoid;
 }
 .site-footer-logo {
   display: block;
@@ -3222,9 +3239,19 @@ button.tab-pricing {
     padding-left: 0;
     padding-right: 0;
   }
-  .site-footer-grid {
+  .site-footer-grid,
+  .site-footer-bottom {
     grid-template-columns: 1fr;
     gap: 22px;
+  }
+  .site-footer-bottom {
+    grid-column: 1;
+  }
+  .site-footer-industries {
+    grid-column: auto;
+  }
+  .site-footer-industries .site-footer-links {
+    columns: 1;
   }
   .site-footer-brand {
     grid-column: 1 / -1;

@@ -9,7 +9,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 const DESCRIPTION =
-  "Branding, websites, and custom software for closet companies, HVAC, plumbing, construction, and logistics businesses with crews in the field.";
+  "Branding, websites, and custom software for field-service companies, product brands, startups, SaaS, non-profits, and marketplaces.";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Industries We Serve: Field Service, Construction & Logistics | BLURRD",
@@ -41,6 +41,13 @@ const NAMES: Record<string, string> = {
   plumbing: "Plumbing",
   construction: "Construction",
   logistics: "Logistics",
+  ecommerce: "eCommerce",
+  "social-media": "Social Media",
+  blockchain: "Blockchain/Web3",
+  startups: "Startups",
+  saas: "SaaS",
+  nonprofit: "Non-Profit",
+  marketplace: "Marketplace",
 };
 
 export default function IndustriesPage() {
@@ -50,7 +57,7 @@ export default function IndustriesPage() {
       <PageHero
         crumbs={[{ name: "Industries", path: "/industries" }]}
         title="Built for businesses with crews in the field."
-        lead="Closet companies, HVAC, plumbing, construction, and logistics. The brand customers see, and the tools the office and crew use every day."
+        lead="Field-service companies, product brands, startups, SaaS, non-profits, and marketplaces. The brand customers see, and the product or tools the team uses."
       />
       <div className="home-rule" />
       <section className="section u-pt-0 home-band">

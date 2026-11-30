@@ -1,5 +1,6 @@
 import { INDUSTRIES, INDUSTRY_SLUGS } from "@/data/industries";
 import { OPERATING_SYSTEMS_HUB, OS_MODULES, OS_MODULE_LINKS } from "@/data/operating-systems";
+import { EXTRA_SERVICES } from "@/data/extra-services";
 import { BRANDING, ONGOING_SUPPORT, SEO_PAGE, WEBFLOW_PAGE, WEBSITES } from "@/data/services";
 import { SITE_URL } from "@/lib/seo";
 
@@ -27,6 +28,7 @@ ${link("Operating Systems", OPERATING_SYSTEMS_HUB.path, OPERATING_SYSTEMS_HUB.an
 ${link("SEO and AI Search", SEO_PAGE.path, SEO_PAGE.answer)}
 ${link("Webflow Development", WEBFLOW_PAGE.path, WEBFLOW_PAGE.answer)}
 ${link("Ongoing Support", ONGOING_SUPPORT.path, ONGOING_SUPPORT.answer)}
+${EXTRA_SERVICES.map((service) => link(service.serviceName, service.path, service.description)).join("\n")}
 
 ## Operating System Modules
 ${OS_MODULE_LINKS.map((m) => link(m.label, OS_MODULES[m.slug].path, OS_MODULES[m.slug].description)).join("\n")}

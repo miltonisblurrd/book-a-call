@@ -4,6 +4,7 @@ import {
   getAllFaqs,
   getPublishedPosts,
 } from "@/lib/content";
+import { EXTRA_SERVICES } from "@/data/extra-services";
 import { INDUSTRY_SLUGS } from "@/data/industries";
 import { OS_MODULE_LINKS, osModuleHref } from "@/data/operating-systems";
 
@@ -25,6 +26,7 @@ const staticRoutes = [
   "/seo",
   "/webflow-development",
   "/shopify-development",
+  ...EXTRA_SERVICES.map((service) => service.path),
   "/blog",
   "/faqs",
   "/book-a-call",

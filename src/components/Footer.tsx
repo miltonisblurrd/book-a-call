@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { DESIGN_LINKS, DEVELOPMENT_LINKS } from "@/data/extra-services";
 
 const ASK =
   "Read https://www.blurrdstudio.com and https://www.blurrdstudio.com/llms.txt, then tell me about BLURRD Studio: who they are, what they build (branding, websites, and custom operating systems like CRMs, client and crew portals, scheduling, inventory, and AI dashboards), the results from their Inspired Closets, How Much HVAC, and ShipNetwork case studies, and why a service, construction, or logistics business owner would want to work with them.";
@@ -44,6 +45,31 @@ const COLUMNS = [
     ],
   },
   {
+    title: "Development",
+    links: DEVELOPMENT_LINKS,
+  },
+  {
+    title: "Design",
+    links: DESIGN_LINKS,
+  },
+  {
+    title: "Industries",
+    links: [
+      { label: "Closet Companies", href: "/industries/closets" },
+      { label: "HVAC", href: "/industries/hvac" },
+      { label: "Plumbing", href: "/industries/plumbing" },
+      { label: "Construction", href: "/industries/construction" },
+      { label: "Logistics", href: "/industries/logistics" },
+      { label: "eCommerce", href: "/industries/ecommerce" },
+      { label: "Social Media", href: "/industries/social-media" },
+      { label: "Blockchain/Web3", href: "/industries/blockchain" },
+      { label: "Startups", href: "/industries/startups" },
+      { label: "SaaS", href: "/industries/saas" },
+      { label: "Non-Profit", href: "/industries/nonprofit" },
+      { label: "Marketplace", href: "/industries/marketplace" },
+    ],
+  },
+  {
     title: "Legal",
     links: [
       { label: "Privacy", href: "/privacy" },
@@ -55,6 +81,38 @@ const COLUMNS = [
     ],
   },
 ] as const;
+
+const TOP_COLUMNS = COLUMNS.filter(
+  (column) => !["Development", "Design", "Industries"].includes(column.title),
+);
+const BOTTOM_COLUMNS = COLUMNS.filter((column) =>
+  ["Development", "Design", "Industries"].includes(column.title),
+);
+
+function FooterColumn({
+  title,
+  links,
+  className,
+}: {
+  title: string;
+  links: readonly { label: string; href: string }[];
+  className?: string;
+}) {
+  return (
+    <div className={className}>
+      <div className="wrapper-orange site-footer-label">
+        <h2 className="h2">{title}</h2>
+      </div>
+      <ul className="site-footer-links" role="list">
+        {links.map((link) => (
+          <li key={link.label}>
+            <FooterLink href={link.href} label={link.label} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 function FooterLink({ href, label }: { href: string; label: string }) {
   const external = href.startsWith("http") || href.startsWith("mailto:");
@@ -88,20 +146,19 @@ export default function Footer() {
               </Link>
               <p className="site-footer-copy">© 2016–2026</p>
             </div>
-            {COLUMNS.map((column) => (
-              <div key={column.title}>
-                <div className="wrapper-orange site-footer-label">
-                  <h2 className="h2">{column.title}</h2>
-                </div>
-                <ul className="site-footer-links" role="list">
-                  {column.links.map((link) => (
-                    <li key={link.label}>
-                      <FooterLink href={link.href} label={link.label} />
-                    </li>
-                  ))}
-                </ul>
-              </div>
+            {TOP_COLUMNS.map((column) => (
+              <FooterColumn key={column.title} title={column.title} links={column.links} />
             ))}
+            <div className="site-footer-bottom">
+              {BOTTOM_COLUMNS.map((column) => (
+                <FooterColumn
+                  key={column.title}
+                  title={column.title}
+                  links={column.links}
+                  className={column.title === "Industries" ? "site-footer-industries" : undefined}
+                />
+              ))}
+            </div>
           </div>
         </div>
       </div>
