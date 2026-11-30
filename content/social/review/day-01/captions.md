@@ -4,7 +4,7 @@ Make 2026-11-30. Post 2026-12-01. Not posted.
 
 ## X
 
-Dana's Monday at Hale Closets is the week itself. An 11 ft primary walk-in at 4182 Brush St lands in the list at $18,640, and the jobs under it move down without the type jumping. The window head is 6 inches lower than the ceiling.
+Dana's Monday at Hale Closets is the week itself: an 11 ft primary walk-in at 4182 Brush St lands in the list at $18,640, and the jobs under it move down without the type jumping. The window on the left wall has a head 6 inches lower than the ceiling.
 
 ## LinkedIn
 
