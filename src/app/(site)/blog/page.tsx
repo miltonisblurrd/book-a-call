@@ -5,9 +5,8 @@ import { getPublishedPosts } from "@/lib/content";
 import { breadcrumbSchema, buildPageMetadata, collectionPageSchema } from "@/lib/seo";
 import CloseCta from "@/components/CloseCta";
 import type { Metadata } from "next";
-import { connection } from "next/server";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 60;
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Blog: Branding, Websites & Software for Service Businesses | BLURRD",
@@ -16,8 +15,7 @@ export const metadata: Metadata = buildPageMetadata({
   path: "/blog",
 });
 
-export default async function BlogPage() {
-  await connection();
+export default function BlogPage() {
   const posts = getPublishedPosts();
   const articles = posts.map((post) => ({
     slug: post.slug,

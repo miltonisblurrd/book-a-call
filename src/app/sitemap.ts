@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { connection } from "next/server";
 import {
   getAllCaseStudies,
   getAllFaqs,
@@ -35,10 +34,9 @@ const staticRoutes = [
   "/privacy",
 ];
 
-export const dynamic = "force-dynamic";
+export const revalidate = 60;
 
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  await connection();
+export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://www.blurrdstudio.com";
 
   const routes: MetadataRoute.Sitemap = staticRoutes.map((path) => ({

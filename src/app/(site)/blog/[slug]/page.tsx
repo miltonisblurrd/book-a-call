@@ -2,6 +2,7 @@ import BlogRecentArticles from "@/components/BlogRecentArticles";
 import JsonLd from "@/components/JsonLd";
 import {
   getPublishedPostBySlug,
+  getPublishedPosts,
   getRecentPosts,
 } from "@/lib/content";
 import {
@@ -14,11 +15,10 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { connection } from "next/server";
 
 type Props = { params: Promise<{ slug: string }> };
 
-export const dynamic = "force-dynamic";
+export const revalidate = 60;
 
 function formatPublishedDate(date: string) {
   const parsed = new Date(`${date}T12:00:00`);
@@ -30,8 +30,11 @@ function formatPublishedDate(date: string) {
   });
 }
 
+export function generateStaticParams() {
+  return getPublishedPosts().map((post) => ({ slug: post.slug }));
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  await connection();
   const { slug } = await params;
   const post = getPublishedPostBySlug(slug);
   if (!post) return {};
@@ -46,7 +49,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function BlogPostPage({ params }: Props) {
-  await connection();
   const { slug } = await params;
   const post = getPublishedPostBySlug(slug);
   if (!post) notFound();
