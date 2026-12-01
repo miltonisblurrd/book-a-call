@@ -3,6 +3,13 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "standalone",
   outputFileTracingRoot: process.cwd(),
+  outputFileTracingIncludes: {
+    "/sitemap.xml": [
+      "./content/blog/**/*.md",
+      "./content/faqs/**/*.md",
+      "./content/case-studies/**/*.md",
+    ],
+  },
   images: { unoptimized: true },
   experimental: {
     devtoolSegmentExplorer: false,
