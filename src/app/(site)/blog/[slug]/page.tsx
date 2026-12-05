@@ -15,10 +15,25 @@ import { MDXRemote } from "next-mdx-remote/rsc";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import type { ComponentProps } from "react";
 
 type Props = { params: Promise<{ slug: string }> };
 
 export const revalidate = 60;
+
+function ArticleLink({ href, children, ...props }: ComponentProps<"a">) {
+  if (typeof href === "string") {
+    const match = href.match(/^\/blog\/([^/#?]+)/);
+    if (match && !getPublishedPostBySlug(decodeURIComponent(match[1]))) {
+      return <span>{children}</span>;
+    }
+  }
+  return (
+    <a href={href} {...props}>
+      {children}
+    </a>
+  );
+}
 
 function formatPublishedDate(date: string) {
   const parsed = new Date(`${date}T12:00:00`);
@@ -116,7 +131,7 @@ export default async function BlogPostPage({ params }: Props) {
             </header>
             <div className="wrapper-blue u-mb-2 u-scroll-none blog-article">
               <div className="u-p-all-around w-richtext blog-content">
-                <MDXRemote source={post.content} />
+                <MDXRemote source={post.content} components={{ a: ArticleLink }} />
               </div>
             </div>
           </article>
