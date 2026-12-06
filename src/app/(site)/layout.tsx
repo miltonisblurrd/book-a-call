@@ -3,6 +3,7 @@ import JsonLd from "@/components/JsonLd";
 import Footer from "@/components/Footer";
 import GlowCode from "@/components/GlowCode";
 import Navigation from "@/components/Navigation";
+import WebflowRuntime from "@/components/WebflowRuntime";
 import WebflowSlider from "@/components/WebflowSlider";
 import { organizationSchema, websiteSchema } from "@/lib/seo";
 import Script from "next/script";
@@ -25,11 +26,7 @@ export default function SiteLayout({
           <WebflowSlider />
         </main>
       </div>
-      <Script
-        src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=635708aab1dd169d3b9ed6aa"
-        strategy="afterInteractive"
-      />
-      <Script src="/js/blurrd-studi.js" strategy="afterInteractive" />
+      <WebflowRuntime />
       <Script
         src="https://cdn.jsdelivr.net/gh/miltonisblurrd/backgroundHover@main/scripts.js"
         strategy="afterInteractive"
