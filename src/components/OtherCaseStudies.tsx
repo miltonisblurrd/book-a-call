@@ -27,7 +27,7 @@ function CaseStudyShowcaseCard({
               {item.name}
             </p>
           </div>
-          {item.thumbnail.endsWith(".mp4") ? (
+          {item.thumbnail.includes(".mp4") ? (
             <video
               src={item.thumbnail}
               className={`image-work-thumbnail ${

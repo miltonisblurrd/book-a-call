@@ -30,7 +30,7 @@ export default function FeaturedWork({
             >
               <div
                 className={
-                  project.image.endsWith(".mp4")
+                  project.image.includes(".mp4")
                     ? `project-spotlight-media ${
                         project.image.includes("shipnetwork")
                           ? "is-video-frame-ship"
@@ -39,7 +39,7 @@ export default function FeaturedWork({
                     : "project-spotlight-media"
                 }
               >
-                {project.image.endsWith(".mp4") ? (
+                {project.image.includes(".mp4") ? (
                   <video
                     src={project.image}
                     autoPlay

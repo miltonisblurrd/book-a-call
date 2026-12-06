@@ -76,7 +76,7 @@ export const CASE_STUDY_SHOWCASE: CaseStudyShowcase[] = [
   {
     slug: "how-much",
     name: "How Much",
-    thumbnail: "/case-studies/how-much-thumb.mp4",
+    thumbnail: "/case-studies/how-much-thumb.mp4?v=2",
     categories: ["Branding", "Website"],
   },
   {

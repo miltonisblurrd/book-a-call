@@ -36,7 +36,7 @@ export const WORK_PROJECTS: WorkProject[] = [
   {
     id: "inspired-closets",
     name: "Inspired Closets",
-    thumbnail: "/case-studies/inspired-closets-thumb.mp4",
+    thumbnail: "/case-studies/inspired-closets-thumb.mp4?v=2",
     categories: ["Product", "Operating System"],
     hoverProps: [
       {
@@ -56,7 +56,7 @@ export const WORK_PROJECTS: WorkProject[] = [
   {
     id: "how-much",
     name: "How Much HVAC",
-    thumbnail: "/case-studies/how-much-thumb.mp4",
+    thumbnail: "/case-studies/how-much-thumb.mp4?v=2",
     categories: ["Branding", "Website", "Operating System"],
     hoverProps: [
       {

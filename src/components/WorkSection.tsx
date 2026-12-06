@@ -156,7 +156,7 @@ function WorkProjectThumbnail({
     };
   }, [active, project.hoverVideo]);
 
-  if (project.thumbnail.endsWith(".mp4")) {
+  if (project.thumbnail.includes(".mp4")) {
     return (
       <video
         src={project.thumbnail}

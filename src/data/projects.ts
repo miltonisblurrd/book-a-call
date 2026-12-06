@@ -16,7 +16,7 @@ export const PROJECTS: Record<ProjectSlug, Project> = {
     outcome:
       "Asked for an AI dashboard. We built the operating system 19 people run the business on.",
     href: "/case-studies/inspired-closets",
-    image: "/case-studies/inspired-closets-thumb.mp4",
+    image: "/case-studies/inspired-closets-thumb.mp4?v=2",
     tags: ["Brand", "Website", "Operating system"],
   },
   "how-much": {
@@ -25,7 +25,7 @@ export const PROJECTS: Record<ProjectSlug, Project> = {
     outcome:
       "Brand, website, and the platform behind it, from first inquiry to paid invoice.",
     href: "/case-studies/how-much",
-    image: "/case-studies/how-much-thumb.mp4",
+    image: "/case-studies/how-much-thumb.mp4?v=2",
     tags: ["Brand", "Website", "Operating system"],
   },
   shipnetwork: {
