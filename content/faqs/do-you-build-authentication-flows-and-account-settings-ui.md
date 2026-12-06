@@ -25,4 +25,4 @@ Yes, on the front-end side. I design and build signup, login, password reset, an
 
 I integrate with your auth provider or backend endpoints — Clerk, Auth0, Supabase, Firebase, or custom APIs. Security-friendly UX matters: clear messaging, safe defaults, and states that do not leak information. The goal is flows that feel polished and trustworthy, not like a template you forgot to customize.
 
-Explore the full build scope on [development services](/services/development), or [book a call](/book-a-call) to talk through your auth setup.
+Explore the full build scope on [development services](/services/operating-systems), or [book a call](/book-a-call) to talk through your auth setup.

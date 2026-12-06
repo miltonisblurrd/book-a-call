@@ -31,4 +31,4 @@ Product design is not a pretty mockup in isolation. It is a usable system of scr
 
 When design and engineering work from different assumptions, you get rework: rebuilt screens, inconsistent components, and launches that feel half-finished. Build-ready design reduces that friction and gets you to user feedback faster.
 
-See the full scope on [web and product design services](/services/design), or [book a call](/book-a-call) to map what your launch needs.
+See the full scope on [web and product design services](/services/websites), or [book a call](/book-a-call) to map what your launch needs.

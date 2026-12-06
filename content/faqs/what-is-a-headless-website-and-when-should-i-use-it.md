@@ -30,4 +30,4 @@ A headless website separates the front end from the content or commerce backend.
 
 Headless gives you control over both sides: how content is managed and how the site looks and performs. It is the right choice when a template-based CMS would compromise your brand or product experience.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to see if headless fits your project.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to see if headless fits your project.

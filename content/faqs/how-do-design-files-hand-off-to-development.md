@@ -23,10 +23,10 @@ The handoff is where many projects break down. I design with development in mind
 - Notes on interaction and behavior when it is not obvious from static screens
 
 **Optional continuity into build**
-- If you want one partner from design through development, I can carry the work into [web and product development](/services/development) — same taste, fewer translation gaps
+- If you want one partner from design through development, I can carry the work into [web and product development](/services/operating-systems) — same taste, fewer translation gaps
 
 ## Why this reduces rework
 
 When engineers reverse-engineer design intent from messy files, you pay twice: in build time and in UI polish that never quite matches the mockup. Clean handoff keeps velocity high after design sign-off.
 
-Review the full design process on [design services](/services/design), or [book a call](/book-a-call) to talk through your stack and handoff needs.
+Review the full design process on [design services](/services/websites), or [book a call](/book-a-call) to talk through your stack and handoff needs.

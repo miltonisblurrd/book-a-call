@@ -3,7 +3,7 @@ import CloseCta from "@/components/CloseCta";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import { getAllFaqs } from "@/lib/content";
-import { breadcrumbSchema, buildPageMetadata, faqAnswerPlainText, faqPageSchema } from "@/lib/seo";
+import { breadcrumbSchema, buildPageMetadata, collectionPageSchema } from "@/lib/seo";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = buildPageMetadata({
@@ -16,15 +16,16 @@ export const metadata: Metadata = buildPageMetadata({
 export default function FaqsPage() {
   const faqs = getAllFaqs();
   const jsonLd = [
-    faqPageSchema(
-      faqs.map((faq) => ({
-        question: faq.title,
-        answer:
-          faqAnswerPlainText(faq.content) ||
-          faq.metaDescription ||
-          faq.description,
-      }))
-    ),
+    collectionPageSchema({
+      name: "FAQs",
+      description:
+        "Answers about BLURRD Studio brand, website, and operating system work for service businesses.",
+      path: "/faqs",
+      items: faqs.map((faq) => ({
+        name: faq.title,
+        path: `/faqs/${faq.slug}`,
+      })),
+    }),
     breadcrumbSchema([{ name: "FAQs", path: "/faqs" }]),
   ];
 

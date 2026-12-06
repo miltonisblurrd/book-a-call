@@ -30,4 +30,4 @@ Yes. I regularly build the front end while your backend team owns the server, da
 
 This model works well for SaaS products, internal tools, and marketing sites backed by a custom CMS or headless API. You keep backend ownership; I deliver a polished, production-ready front end.
 
-Learn more on [development services](/services/development), or [book a call](/book-a-call) to discuss your API and team setup.
+Learn more on [development services](/services/operating-systems), or [book a call](/book-a-call) to discuss your API and team setup.

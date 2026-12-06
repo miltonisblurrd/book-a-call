@@ -28,4 +28,4 @@ Yes. I translate your new identity into real UI decisions: typography scale, spa
 
 The goal is one cohesive experience. Users should never feel a mismatch between your site and your product.
 
-See the full design scope on [design services](/services/design), or [book a call](/book-a-call) to plan a rebrand rollout across your product.
+See the full design scope on [design services](/services/websites), or [book a call](/book-a-call) to plan a rebrand rollout across your product.

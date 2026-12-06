@@ -28,4 +28,4 @@ I design with development constraints in mind so what you approve in Figma is wh
 
 When design and dev speak the same language, projects move faster and the final product feels closer to the vision. That is especially important on tight timelines where there is no room for guesswork in implementation.
 
-See [design services](/services/design) or [book a call](/book-a-call) to talk through your handoff needs.
+See [design services](/services/websites) or [book a call](/book-a-call) to talk through your handoff needs.

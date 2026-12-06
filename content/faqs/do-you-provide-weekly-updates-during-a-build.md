@@ -25,4 +25,4 @@ Yes. Des, your project manager, sends consistent weekly updates so you always kn
 
 Surprises near launch are expensive. Regular updates keep stakeholders aligned, reduce back-and-forth, and make it easier to catch scope drift early. You stay informed without sitting in status meetings all week. Most clients review updates in under ten minutes and reply only when a decision is needed.
 
-If you want a build process that feels calm and predictable, [book a call](/book-a-call) or see how we run [operating system](/services/development) and website projects.
+If you want a build process that feels calm and predictable, [book a call](/book-a-call) or see how we run [operating system](/services/operating-systems) and website projects.

@@ -27,4 +27,4 @@ Yes. I diagnose what is slowing your site down and prioritize fixes that improve
 
 I retest with Lighthouse and real-world metrics to confirm improvement, not just theoretical gains. Speed work should be measurable, and I share before-and-after numbers so you can see the impact clearly. Most fixes are front-end and do not require a full rebuild.
 
-If your site scores poorly on Core Web Vitals, see [development services](/services/development) or [book a call](/book-a-call) for a performance audit.
+If your site scores poorly on Core Web Vitals, see [development services](/services/operating-systems) or [book a call](/book-a-call) for a performance audit.

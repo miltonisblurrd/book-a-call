@@ -5,6 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
+      disallow: ["/api/", "/_next/static/media/"],
     },
     sitemap: "https://www.blurrdstudio.com/sitemap.xml",
   };

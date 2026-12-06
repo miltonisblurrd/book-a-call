@@ -30,4 +30,4 @@ Yes. I design and build landing pages that match your brand and are optimized fo
 
 Sending paid traffic to a generic homepage wastes budget. A focused landing page with one job — convert — gives your campaign a real chance to perform.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to scope a landing page for your next campaign.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to scope a landing page for your next campaign.

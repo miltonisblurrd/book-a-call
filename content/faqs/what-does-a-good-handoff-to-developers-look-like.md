@@ -27,4 +27,4 @@ A good handoff has clear components, states, responsive behavior, and notes for 
 
 Bad handoffs create rework. Developers rebuild screens, make inconsistent UI decisions, and launch products that look nothing like the design. Clean handoff saves weeks of back-and-forth and gets you to launch faster.
 
-See the full scope on [web and product design](/services/design), or [book a call](/book-a-call) to talk through design and handoff for your project.
+See the full scope on [web and product design](/services/websites), or [book a call](/book-a-call) to talk through design and handoff for your project.

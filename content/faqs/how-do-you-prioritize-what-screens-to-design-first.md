@@ -28,4 +28,4 @@ I prioritize by impact: the screens tied to activation, conversion, and daily us
 
 Designing the right screens first means development and testing can start sooner. You also avoid spending budget polishing admin tools before the core user journey is validated. That sequencing keeps early feedback focused on what actually moves the business.
 
-See [design services](/services/design) or [book a call](/book-a-call) to map priorities for your product.
+See [design services](/services/websites) or [book a call](/book-a-call) to map priorities for your product.

@@ -30,4 +30,4 @@ Yes. I can redesign and migrate your site while preserving SEO basics and improv
 
 Bad migrations lose traffic, break links, and leave you with a site that is harder to manage than before. A planned migration protects what you have while setting you up to grow.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to scope your migration.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to scope your migration.

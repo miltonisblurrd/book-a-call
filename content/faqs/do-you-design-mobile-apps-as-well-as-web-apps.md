@@ -26,4 +26,4 @@ Yes. I design iOS and mobile-first experiences alongside web apps and dashboards
 
 Mobile is where most users first experience your product. When the UI ignores platform patterns or feels cramped, people bounce before they understand the value. Good mobile design removes friction, builds trust fast, and sets the tone for every session that follows.
 
-See the full scope on [web and product design](/services/design), or [book a call](/book-a-call) to talk through your mobile or web app needs.
+See the full scope on [web and product design](/services/websites), or [book a call](/book-a-call) to talk through your mobile or web app needs.

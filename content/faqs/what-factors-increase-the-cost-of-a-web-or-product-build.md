@@ -27,4 +27,4 @@ Cost increases when scope gets complex, and I clarify those drivers during disco
 
 Clear scope keeps cost predictable. I will tell you honestly when something is out of budget and suggest a phased approach so you can still launch on time.
 
-If you want a scoped estimate before committing, see [development services](/services/development) or [book a call](/book-a-call) to walk through your project.
+If you want a scoped estimate before committing, see [development services](/services/operating-systems) or [book a call](/book-a-call) to walk through your project.

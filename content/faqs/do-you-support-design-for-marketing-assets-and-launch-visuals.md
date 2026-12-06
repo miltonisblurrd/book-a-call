@@ -26,4 +26,4 @@ Yes. I design launch assets that match your brand and help your product look cre
 
 A strong product with weak launch visuals sends mixed signals. When your deck, site, and product UI feel like the same brand, you look ready — not like you rushed the parts people see first. Consistency at launch builds credibility before users ever click a button.
 
-See the full scope on [web and product design](/services/design), or [book a call](/book-a-call) to scope launch assets for your timeline.
+See the full scope on [web and product design](/services/websites), or [book a call](/book-a-call) to scope launch assets for your timeline.

@@ -27,4 +27,4 @@ Yes, when you need flexible content and a custom front end. I set up schemas, co
 
 A headless CMS separates content from presentation. Your team gets an easy editing experience, and your site gets a custom front end that performs well and looks exactly how you designed it.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to talk through CMS options for your stack.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to talk through CMS options for your stack.

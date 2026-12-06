@@ -28,4 +28,4 @@ I design error states by first mapping the most common failures — invalid inpu
 
 Products that only design the happy path feel unfinished the moment something goes wrong — which is exactly when users need clarity most.
 
-See how real states fit into a product design engagement on [design services](/services/design), or [book a call](/book-a-call) to audit your highest-friction flows.
+See how real states fit into a product design engagement on [design services](/services/websites), or [book a call](/book-a-call) to audit your highest-friction flows.

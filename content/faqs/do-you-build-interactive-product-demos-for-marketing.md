@@ -25,4 +25,4 @@ Yes. I build lightweight interactive demos that show your product story without 
 
 Demos shine on landing pages, sales decks, and launch campaigns where screenshots fall flat. A well-built demo increases understanding faster than a wall of copy. I keep scope tight so the demo ships on time and stays maintainable after launch.
 
-If you want prospects to feel the product before they commit, explore [development services](/services/development) or [book a call](/book-a-call) to scope a demo for your launch.
+If you want prospects to feel the product before they commit, explore [development services](/services/operating-systems) or [book a call](/book-a-call) to scope a demo for your launch.

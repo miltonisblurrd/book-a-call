@@ -33,4 +33,4 @@ Yes. Many product orgs already have PMs, designers, or engineers in place — th
 - You are between design hires and need momentum now
 - You want design that translates cleanly into your engineering stack
 
-Learn more on [design services](/services/design), or [book a call](/book-a-call) to talk through how we would plug into your team.
+Learn more on [design services](/services/websites), or [book a call](/book-a-call) to talk through how we would plug into your team.

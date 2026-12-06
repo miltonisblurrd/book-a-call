@@ -15,6 +15,19 @@ import { notFound } from "next/navigation";
 
 type Props = { params: Promise<{ slug: string }> };
 
+const NEXT_STEP: Record<string, { href: string; label: string }> = {
+  branding: { href: "/services/branding", label: "Brand identity" },
+  design: { href: "/services/websites", label: "Websites" },
+  development: { href: "/services/operating-systems", label: "Operating systems" },
+  "web-product-development": {
+    href: "/services/operating-systems",
+    label: "Operating systems",
+  },
+  "platforms-tools": { href: "/services/websites", label: "Websites" },
+  "process-collaboration": { href: "/about", label: "How the studio works" },
+  "pricing-engagements": { href: "/book-a-call", label: "Book a 15-minute call" },
+};
+
 export async function generateStaticParams() {
   return getAllFaqs().map((faq) => ({ slug: faq.slug }));
 }
@@ -24,8 +37,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const faq = getFaqBySlug(slug);
   if (!faq) return {};
 
+  const title = faq.title.includes("BLURRD") ? faq.title : `${faq.title} | BLURRD Studio`;
+
   return buildPageMetadata({
-    title: faq.titleTag || faq.title,
+    title,
     description: faq.metaDescription || faq.description,
     path: `/faqs/${slug}`,
   });
@@ -67,6 +82,13 @@ export default async function FaqDetailPage({ params }: Props) {
           <div className="wrapper-blue u-mb-2 u-mt-2 u-scroll-none faq-answer">
             <div className="u-p-all-around w-richtext">
               <MDXRemote source={faq.content} />
+              {faq.categorySlug && NEXT_STEP[faq.categorySlug] ? (
+                <p className="text-paragraph u-mt-2 u-mb-0">
+                  <Link href={NEXT_STEP[faq.categorySlug].href} className="u-extra-bold">
+                    {NEXT_STEP[faq.categorySlug].label}
+                  </Link>
+                </p>
+              ) : null}
             </div>
           </div>
         </div>

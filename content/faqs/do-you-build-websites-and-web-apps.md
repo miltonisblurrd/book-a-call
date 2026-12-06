@@ -26,4 +26,4 @@ Yes. Development spans marketing presence and product execution — whatever you
 
 The right stack depends on your team, timeline, and growth plans — not a one-size-fits-all template. Common paths include Next.js for product-grade apps, Webflow for marketing velocity, and headless setups when you need both performance and content flexibility. Every build prioritizes clean handoff, maintainable code, and fast loads.
 
-If you are scoping a site, app, or MVP, see [development services](/services/development) or [book a call](/book-a-call) to talk through the right approach.
+If you are scoping a site, app, or MVP, see [development services](/services/operating-systems) or [book a call](/book-a-call) to talk through the right approach.

@@ -31,4 +31,4 @@ Most builds ship in **1–4 week sprints** depending on:
 
 Clear scope, async updates, and defined review points. You are not waiting on mystery progress — you see working builds early and often.
 
-Review the process on [development services](/services/development). Have a deadline? [Book a call](/book-a-call) and we can map sprints to your launch.
+Review the process on [development services](/services/operating-systems). Have a deadline? [Book a call](/book-a-call) and we can map sprints to your launch.

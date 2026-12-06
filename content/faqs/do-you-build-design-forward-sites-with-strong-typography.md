@@ -25,4 +25,4 @@ Yes. Typography is usually the main driver of a premium feel. I design type syst
 
 Strong type makes a site feel designed without relying on heavy imagery or animation. It is one of the highest-impact upgrades you can make, especially for content-heavy or B2B sites where clarity matters more than flash.
 
-If you want a site that feels design-forward from the first scroll, see [development services](/services/development) or [book a call](/book-a-call) to talk through your project.
+If you want a site that feels design-forward from the first scroll, see [development services](/services/operating-systems) or [book a call](/book-a-call) to talk through your project.

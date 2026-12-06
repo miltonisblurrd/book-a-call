@@ -25,4 +25,4 @@ Choose Next.js when you need performance, flexibility, and custom logic beyond a
 
 Next.js is not automatic. Webflow or a simpler stack may be faster for a marketing-only site with no product surface. The key is matching the stack to your operating reality: team skills, maintenance capacity, timeline, and what you are building toward in twelve months.
 
-If you are deciding between Next.js and other options, see [development services](/services/development) or [book a call](/book-a-call) to scope the right foundation.
+If you are deciding between Next.js and other options, see [development services](/services/operating-systems) or [book a call](/book-a-call) to scope the right foundation.

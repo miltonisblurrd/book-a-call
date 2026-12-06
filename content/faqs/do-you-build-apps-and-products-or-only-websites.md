@@ -31,4 +31,4 @@ I build both. I design and develop websites, product front ends, and app experie
 
 Many studios only do brochure sites. When your marketing site and product UI need to feel like the same brand — and your front end needs to actually work — you need someone who understands both sides.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to scope what you need to build.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to scope what you need to build.

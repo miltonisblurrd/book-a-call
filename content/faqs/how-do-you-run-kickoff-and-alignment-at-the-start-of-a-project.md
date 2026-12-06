@@ -28,4 +28,4 @@ I start every project with a kickoff focused on removing ambiguity. We clarify g
 
 Good kickoff prevents the slowdowns that show up mid-project when assumptions were never spoken out loud. Teams that skip this step usually lose a week later redoing work that could have been aligned on day one.
 
-If you are starting a new build, [book a call](/book-a-call) to walk through kickoff, or review [development services](/services/development) for the full process.
+If you are starting a new build, [book a call](/book-a-call) to walk through kickoff, or review [development services](/services/operating-systems) for the full process.

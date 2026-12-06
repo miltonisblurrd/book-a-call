@@ -28,4 +28,4 @@ Yes. I can elevate UI through better hierarchy, spacing, typography, and interac
 
 You get a better experience without a full rebuild — and a clearer picture of where deeper product changes would actually pay off.
 
-See the full approach on [design services](/services/design), or [book a call](/book-a-call) to walk through the screens that need the most attention.
+See the full approach on [design services](/services/websites), or [book a call](/book-a-call) to walk through the screens that need the most attention.

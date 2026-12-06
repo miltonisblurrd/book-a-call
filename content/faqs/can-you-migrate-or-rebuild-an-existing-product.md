@@ -26,4 +26,4 @@ Yes. Many teams come with something live that is slow, fragile, or locked into t
 
 Scope the highest-impact wins first: core pages, key product flows, and integrations that block launch. Align stakeholders on what changes vs what stays so the project does not balloon into a multi-year rewrite. Document the cutover plan before writing code so launch week is boring — in a good way.
 
-Explore the approach on [development services](/services/development), or [book a call](/book-a-call) to discuss your current stack and goals.
+Explore the approach on [development services](/services/operating-systems), or [book a call](/book-a-call) to discuss your current stack and goals.

@@ -28,4 +28,4 @@ I simplify forms so more users finish them. Better forms usually mean more signu
 
 Forms are one of the highest-leverage UX improvements you can make. Even small changes to field order, labels, or error copy can lift completion rates without touching your backend.
 
-See [design services](/services/design) or [book a call](/book-a-call) if your signup or checkout flow needs work.
+See [design services](/services/websites) or [book a call](/book-a-call) if your signup or checkout flow needs work.

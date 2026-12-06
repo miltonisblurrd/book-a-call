@@ -30,4 +30,4 @@ Most builds take 3 to 8 weeks depending on scope. I move faster when content is 
 
 Unrealistic timelines lead to cut corners or blown deadlines. Honest scoping upfront keeps quality high and gets you to launch without the chaos of a rushed build.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to get a realistic timeline for your project.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to get a realistic timeline for your project.

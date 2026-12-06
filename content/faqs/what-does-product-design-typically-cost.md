@@ -30,4 +30,4 @@ The scope conversation covers:
 
 You do not need a perfect brief to start. A short discovery call is enough to recommend the right sprint plan: a focused flow redesign, or a full launch-ready UI package.
 
-See everything included on [design services](/services/design), or [book a 15-minute call](/book-a-call) for a scoped recommendation.
+See everything included on [design services](/services/websites), or [book a 15-minute call](/book-a-call) for a scoped recommendation.

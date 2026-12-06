@@ -27,4 +27,4 @@ Yes. I can respect your current identity while upgrading layout, typography, spa
 
 You do not always need a full rebrand to fix a product that feels dated. Targeted UI improvements can make the experience feel modern and trustworthy while keeping the brand your audience already knows. The result feels like an upgrade, not a reset.
 
-See the full scope on [web and product design](/services/design), or [book a call](/book-a-call) to review your current UI and brand assets.
+See the full scope on [web and product design](/services/websites), or [book a call](/book-a-call) to review your current UI and brand assets.

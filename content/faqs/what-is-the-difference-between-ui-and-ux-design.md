@@ -27,4 +27,4 @@ UI and UX are related but not interchangeable. UX is the architecture — how th
 
 Great UI on a broken flow still fails. A logical flow with ugly UI still loses trust. I design both together so the experience looks sharp and feels effortless — which is especially important for SaaS products where users judge credibility in seconds.
 
-See how UI and UX work together on [design services](/services/design), or [book a call](/book-a-call) to discuss your product design needs.
+See how UI and UX work together on [design services](/services/websites), or [book a call](/book-a-call) to discuss your product design needs.

@@ -28,4 +28,4 @@ Yes. I align the landing page with your product UI so the experience feels conti
 
 If your landing page and app feel like two different products, that gap costs you conversions. I treat the landing as the first screen of the product experience, not a separate marketing artifact.
 
-See [development services](/services/development) or [book a call](/book-a-call) to align them.
+See [development services](/services/operating-systems) or [book a call](/book-a-call) to align them.

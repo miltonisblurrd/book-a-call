@@ -33,4 +33,4 @@ Yes. I can build Shopify storefronts, custom themes, or headless setups when per
 
 Shopify's default themes work for basic stores. When your brand and product experience need to feel premium — and perform well on mobile — a custom or headless build is worth the investment.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to talk through Shopify options for your store.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to talk through Shopify options for your store.

@@ -25,4 +25,4 @@ Sometimes, yes — if scope is tight and decisions are fast. I run focused sprin
 
 You will not get a fully featured product in two weeks. You will get something real enough to test with users, share with investors, or validate a campaign — without cutting corners on quality for what is in scope. Speed and quality are not opposites when scope is honest.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to see if your timeline and scope fit a sprint.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to see if your timeline and scope fit a sprint.

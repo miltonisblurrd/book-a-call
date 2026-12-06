@@ -25,4 +25,4 @@ Yes — when you need full control over storefront UX and performance. Hydrogen 
 
 The right choice depends on scale, ambition, and who will maintain the store after launch. Hydrogen rewards teams that want differentiation and can invest in a modern front-end. A well-built standard Shopify theme may be the smarter move when the product and operations are still finding their footing.
 
-If you are weighing headless Shopify against other options, see [development services](/services/development) or [book a call](/book-a-call) to talk through your store goals.
+If you are weighing headless Shopify against other options, see [development services](/services/operating-systems) or [book a call](/book-a-call) to talk through your store goals.

@@ -28,4 +28,4 @@ Yes, when it makes sense for the product and audience. Dark mode is not a checkb
 
 Done right, both modes feel like part of one system — not like light mode with inverted colors pasted on top.
 
-See the full design scope on [design services](/services/design), or [book a call](/book-a-call) to talk through whether dual-mode design fits your product.
+See the full design scope on [design services](/services/websites), or [book a call](/book-a-call) to talk through whether dual-mode design fits your product.

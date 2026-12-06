@@ -28,4 +28,4 @@ Yes. Perceived performance is a design problem as much as a backend problem. I u
 
 These details separate products that feel polished from ones that feel broken under real network conditions. Users judge speed by what they see on screen, not by your server response time alone.
 
-See [design services](/services/design) or [book a call](/book-a-call) to improve perceived speed in your product.
+See [design services](/services/websites) or [book a call](/book-a-call) to improve perceived speed in your product.

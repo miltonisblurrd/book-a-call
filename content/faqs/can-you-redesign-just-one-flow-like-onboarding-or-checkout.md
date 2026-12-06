@@ -30,4 +30,4 @@ Yes. Redesigning a single high-impact flow is often the smartest move when conve
 
 Onboarding, checkout, signup, password reset, and empty states are common targets. Fixing one painful flow often lifts metrics across the product.
 
-See what is included in a design engagement on [design services](/services/design), or [book a call](/book-a-call) to scope a flow redesign sprint.
+See what is included in a design engagement on [design services](/services/websites), or [book a call](/book-a-call) to scope a flow redesign sprint.

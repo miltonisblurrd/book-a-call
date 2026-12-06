@@ -30,4 +30,4 @@ You do not need a six-week research program to catch obvious friction. I validat
 
 Expensive lab studies, surveys about color preferences, and testing every screen before anything ships. The goal is fast signal on the decisions that matter most.
 
-Learn more about my design process on [design services](/services/design), or [book a call](/book-a-call) to discuss validation for your project.
+Learn more about my design process on [design services](/services/websites), or [book a call](/book-a-call) to discuss validation for your project.

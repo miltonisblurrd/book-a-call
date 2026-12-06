@@ -26,4 +26,4 @@ Yes. Sprint pricing works when scope is tight and the outcome is clear. You get 
 
 Open-ended projects drift. Sprints force clarity upfront, which means faster decisions and a cleaner finish. You know what you are paying for and what you will have in hand when the sprint ends. Most sprints run one to three weeks depending on scope.
 
-If you have a focused deliverable with a deadline, [book a call](/book-a-call) to scope a sprint, or review [development services](/services/development) for larger build options.
+If you have a focused deliverable with a deadline, [book a call](/book-a-call) to scope a sprint, or review [development services](/services/operating-systems) for larger build options.

@@ -30,4 +30,4 @@ Yes. UX writing is part of product design, not an afterthought. The words inside
 
 I keep language consistent with your brand tone so the product feels cohesive — clear and direct, not overly clever. Small words have outsized impact on task completion and user trust.
 
-See how UX writing fits into design projects on [design services](/services/design), or [book a call](/book-a-call) to discuss microcopy for your product.
+See how UX writing fits into design projects on [design services](/services/websites), or [book a call](/book-a-call) to discuss microcopy for your product.

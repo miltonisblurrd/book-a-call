@@ -30,4 +30,4 @@ QA is where small details become professional results. Before anything goes live
 
 I fix what I find before launch — not after. For anything requiring backend changes, I document clearly so your team can address it quickly. You get a launch-ready product, not a beta disguised as a release.
 
-See the full development process on [development services](/services/development), or [book a call](/book-a-call) to discuss launch readiness for your project.
+See the full development process on [development services](/services/operating-systems), or [book a call](/book-a-call) to discuss launch readiness for your project.

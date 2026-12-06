@@ -26,4 +26,4 @@ Yes. Web and product design covers the interfaces your users and teams actually 
 
 Dashboards fail when everything competes for attention. Good product design prioritizes the job each screen needs to do, uses consistent components, and plans for density without clutter. Empty, loading, error, and permission states are part of the deliverable — because that is where users decide whether your product feels professional.
 
-If you are building or redesigning a web app, dashboard, or product surface, see [design services](/services/design) or [book a call](/book-a-call) to talk through your product.
+If you are building or redesigning a web app, dashboard, or product surface, see [design services](/services/websites) or [book a call](/book-a-call) to talk through your product.

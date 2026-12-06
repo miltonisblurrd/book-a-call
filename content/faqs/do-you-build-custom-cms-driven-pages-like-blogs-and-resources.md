@@ -28,4 +28,4 @@ Yes. I set up structured content types so blogs, FAQs, and resource pages are ea
 
 Content marketing only works if publishing stays sustainable. I typically work with headless CMS options like Sanity or Contentful, depending on your team size and workflow preferences.
 
-See [development services](/services/development) or [book a call](/book-a-call) to scope a CMS build for your team.
+See [development services](/services/operating-systems) or [book a call](/book-a-call) to scope a CMS build for your team.

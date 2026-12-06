@@ -26,4 +26,4 @@ Consistency comes from rules, not endless redesigns. I set up a design system in
 
 Without structure, each new feature looks slightly different. That erodes trust, slows development, and forces engineers to rebuild the same UI decisions repeatedly. A consistent system lets your team ship faster as the product grows.
 
-See the full scope on [web and product design](/services/design), or [book a call](/book-a-call) to talk through your product's design needs.
+See the full scope on [web and product design](/services/websites), or [book a call](/book-a-call) to talk through your product's design needs.

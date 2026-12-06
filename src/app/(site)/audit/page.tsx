@@ -75,6 +75,50 @@ export default function AuditPage() {
           </div>
         </div>
       </section>
+      <section className="section u-pt-0 home-band">
+        <div className="container home">
+          <div className="wrapper-orange">
+            <h2 className="h2">What You Get Back</h2>
+          </div>
+          <div className="wrapper-blue u-scroll-none">
+            <div className="u-p-20-around">
+              <p className="text-paragraph u-text-gray">
+                A short written review, usually about a page, within 24 hours. It is a read of the
+                site you have, not a score from an SEO tool and not a proposal.
+              </p>
+              <p className="text-paragraph u-text-gray u-mt-2 u-mb-0">
+                You get four things in plain language: how the brand reads to a first-time visitor,
+                the specific spots that lose the lead (headline, proof, service area, or the form),
+                whether Google and AI assistants can tell what you do and where you work, and where
+                the process breaks after someone submits. That last part is who gets the lead, how
+                fast, and what the customer sees next.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="section u-pt-0 home-band">
+        <div className="container home">
+          <div className="wrapper-orange">
+            <h2 className="h2">{"Who It's For"}</h2>
+          </div>
+          <div className="wrapper-blue u-scroll-none">
+            <div className="u-p-20-around">
+              <p className="text-paragraph u-text-gray">
+                Service, construction, and logistics companies whose website is supposed to start a
+                job. If the site already does that and you know you need a CRM, a crew portal, or a
+                rebuild, skip the audit and book the call.
+              </p>
+              <p className="text-paragraph u-text-gray u-mt-2 u-mb-0">
+                The audit is not a forty-page SEO report, a ranking guarantee, or a redesign. If
+                the review points at scheduling, crews, inventory, or payments, we say so. The next
+                step is an Operations Walkthrough, and that fee is credited toward the system if
+                you build it with us. Plenty of audits stop at the email.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
       <section id="request" className="section u-pt-0 home-band">
         <div className="container home">
           <div className="wrapper-orange">

@@ -30,4 +30,4 @@ Yes. Dashboards, admin panels, and internal tools are a core part of my product 
 
 SaaS admin panels, analytics dashboards, CRM interfaces, ops tools, and customer support views. I design for the people who use these tools daily — not just the demo screenshot.
 
-See examples and scope details on [design services](/services/design), or [book a call](/book-a-call) to walk through your dashboard needs.
+See examples and scope details on [design services](/services/websites), or [book a call](/book-a-call) to walk through your dashboard needs.

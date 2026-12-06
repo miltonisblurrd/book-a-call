@@ -30,4 +30,4 @@ The scope conversation covers:
 
 You do not need a full technical spec to start. A short discovery call is enough to recommend the right build plan — a launch-ready MVP, a marketing site, or a phased rebuild that spreads investment across milestones.
 
-See everything included on [development services](/services/development), or [book a 15-minute call](/book-a-call) for a scoped recommendation.
+See everything included on [development services](/services/operating-systems), or [book a 15-minute call](/book-a-call) for a scoped recommendation.

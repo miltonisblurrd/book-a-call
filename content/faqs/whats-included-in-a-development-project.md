@@ -31,4 +31,4 @@ Development is not just pushing code — it is shipping something stable, fast, 
 
 Fragile builds create hidden cost: slow pages, broken mobile layouts, and engineering time spent firefighting instead of shipping features. A solid launch foundation gives your team room to grow the product.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to scope your build.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to scope your build.

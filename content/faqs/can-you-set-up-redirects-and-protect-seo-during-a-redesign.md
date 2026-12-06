@@ -4,28 +4,35 @@ description: "Redesign without losing rankings."
 category: "Web Product Development"
 categorySlug: "web-product-development"
 titleTag: "Redirects and SEO Protection"
-metaDescription: "Yes. I map old URLs to new ones, implement redirects, preserve metadata and internal linking, and monitor post-launch so your redesign does not cost you traffic."
+metaDescription: "Yes. BLURRD maps old URLs to new ones, ships 301 redirects, keeps titles and canonicals, and checks Search Console after launch so a redesign does not drop your traffic."
 ---
 
-Yes. I map old URLs to new URLs and implement redirects so a redesign does not cost you months of SEO momentum. SEO protection is a process, not a checkbox you tick on launch day.
+Yes. We map old URLs to new ones and ship the redirects before the new site replaces the old one. A redesign should not cost you the rankings you already earned. That work is a process, not a checkbox on launch day.
 
 ## What SEO protection includes
 
-**Pre-launch mapping**
-- A full audit of existing URLs, rankings, and inbound links
-- 301 redirect rules for renamed, merged, or removed pages
-- Preservation of title tags, meta descriptions, and canonical structure where it matters
+**Before launch**
 
-**Structure and performance**
-- Internal linking patterns that keep authority flowing to key pages
-- Clean sitemap and robots configuration for the new architecture
-- Core Web Vitals checks so speed improvements support rankings, not hurt them
+- An audit of existing URLs, the ones that earn traffic, and the ones with inbound links
+- 301 redirects for every URL that is renamed, merged, or removed
+- Titles, descriptions, and a canonical on each new page that points at that page
 
-**Post-launch monitoring**
-- Broken link checks and Search Console review for crawl errors
-- Indexing verification on high-traffic pages
-- Quick fixes if unexpected 404s or redirect chains appear
+**Structure and speed**
 
-You get a better site without starting SEO from zero. Most traffic dips I see on redesigns come from skipped redirect mapping, not from the new design itself.
+- Internal links that point at the new URL, not at a redirect
+- A sitemap and robots file that match the new site
+- Core Web Vitals checked so the new site is faster, not just restyled
 
-If you are planning a redesign, see [development services](/services/development) or [book a call](/book-a-call) to talk through your migration plan.
+**After launch**
+
+- A pass for broken links and redirect chains
+- Search Console checked for crawl errors and pages that dropped out of the index
+- Fixes if unexpected 404s show up
+
+Most traffic dips we see after a redesign come from a skipped redirect map, not from the new design.
+
+## What we check on our own launches
+
+Before a new BLURRD site goes live, we export the current URLs, mark which ones earn traffic or have links, and write a 301 for every URL that moves or goes away. After launch we look for 404s and for chains, where an old URL redirects to a second URL that redirects again. One hop is the goal.
+
+If you are planning a redesign, see [operating systems and websites](/services/operating-systems) or [book a call](/book-a-call) to talk through the migration.

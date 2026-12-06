@@ -33,4 +33,4 @@ Yes. Many companies have internal engineers but need extra capacity, senior fron
 - You are between hires and have a hard deadline
 - You want design-to-build continuity from the same partner
 
-Learn more on [development services](/services/development), or [book a call](/book-a-call) to talk through how we would plug into your team.
+Learn more on [development services](/services/operating-systems), or [book a call](/book-a-call) to talk through how we would plug into your team.

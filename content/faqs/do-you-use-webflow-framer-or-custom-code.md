@@ -30,4 +30,4 @@ I use all three — and the right choice depends on your goals, team, and how yo
 
 I recommend the stack during discovery based on maintenance capacity, integration needs, performance requirements, and timeline — not personal preference. The goal is a site or product your team can actually run after I hand it off.
 
-See platform options and examples on [development services](/services/development), or [book a call](/book-a-call) to discuss the right stack for your project.
+See platform options and examples on [development services](/services/operating-systems), or [book a call](/book-a-call) to discuss the right stack for your project.

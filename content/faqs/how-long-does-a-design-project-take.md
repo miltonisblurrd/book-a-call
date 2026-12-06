@@ -31,4 +31,4 @@ Most design engagements run in **1–3 week sprints** depending on:
 
 Structured async updates, defined decision points, and scope that matches your launch date — not a bloated wish list. Direction gets locked early so later sprints are execution, not endless revision.
 
-Review the process on [design services](/services/design). Have a launch in mind? [Book a call](/book-a-call) and we can map sprints to your roadmap.
+Review the process on [design services](/services/websites). Have a launch in mind? [Book a call](/book-a-call) and we can map sprints to your roadmap.

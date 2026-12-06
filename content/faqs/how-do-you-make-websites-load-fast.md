@@ -30,4 +30,4 @@ Speed comes from intentional design and clean implementation — not tricks. I o
 
 Slow sites lose users, hurt SEO, and undermine trust — especially on mobile. Performance is a product decision, and I treat it as part of the build, not an afterthought.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to audit your current site speed.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to audit your current site speed.

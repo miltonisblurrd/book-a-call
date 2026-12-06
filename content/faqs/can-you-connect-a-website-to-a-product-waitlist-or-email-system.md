@@ -25,4 +25,4 @@ Yes. I connect your site to a waitlist or email system so traffic turns into a l
 
 Waitlists work best when signup feels effortless. A clunky form or a silent failure after submit kills momentum fast. I design and build the full flow so it feels seamless end to end, from the CTA through confirmation and into your email tool.
 
-If you need a waitlist or email capture wired into your site, see [development services](/services/development) or [book a call](/book-a-call) to scope the integration.
+If you need a waitlist or email capture wired into your site, see [development services](/services/operating-systems) or [book a call](/book-a-call) to scope the integration.

@@ -31,4 +31,4 @@ Product UI design is not a pretty mockup in isolation. I deliver key screens, re
 
 When design files are messy or incomplete, engineering fills gaps with inconsistent decisions. Build-ready design reduces rework and gets your product in front of users faster.
 
-See the full scope on [web and product design](/services/design), or [book a call](/book-a-call) to map what your product launch needs.
+See the full scope on [web and product design](/services/websites), or [book a call](/book-a-call) to map what your product launch needs.

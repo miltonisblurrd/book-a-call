@@ -25,4 +25,4 @@ I keep the work high-touch without filling your calendar. Most progress happens 
 
 You stay closely involved in the work without losing your week to status calls. Decisions get documented, feedback loops stay short, and the process still feels personal. That balance works well for founders and lean teams who need visibility without a full-time meeting load.
 
-If you want a boutique experience that respects your time, [book a call](/book-a-call) to talk through how I work, or see [design services](/services/design) for the full collaboration model.
+If you want a boutique experience that respects your time, [book a call](/book-a-call) to talk through how I work, or see [design services](/services/websites) for the full collaboration model.

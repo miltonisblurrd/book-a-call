@@ -31,4 +31,4 @@ I handle design, development, responsive behavior, basic SEO setup, and launch s
 
 Template sites look like templates. A custom build gives you a site that reflects your brand, performs well, and scales with your business — without starting over in a year.
 
-See the full scope on [web and product development](/services/development), or [book a call](/book-a-call) to scope your custom build.
+See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to scope your custom build.

@@ -25,4 +25,4 @@ Yes. I create a component library in Figma with consistent naming, variants, and
 
 When teams iterate without a system, consistency breaks first. Colors drift, spacing gets random, and every new screen takes longer. A library protects quality while keeping speed up, and it gives engineers a clearer map when they build matching components in code. That alignment saves rework on both sides.
 
-If your product is outgrowing one-off screens, see [design services](/services/design) or [book a call](/book-a-call) to talk through building a library for your team.
+If your product is outgrowing one-off screens, see [design services](/services/websites) or [book a call](/book-a-call) to talk through building a library for your team.
