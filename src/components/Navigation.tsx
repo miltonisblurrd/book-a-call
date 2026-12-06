@@ -32,7 +32,7 @@ type RiveRuntime = {
   };
   Layout: new (opts: { fit: unknown; alignment: unknown }) => unknown;
   Fit: { Contain: unknown };
-  Alignment: { Center: unknown };
+  Alignment: { Center: unknown; CenterLeft: unknown };
 };
 
 export default function Navigation() {
@@ -81,7 +81,7 @@ export default function Navigation() {
         useOffscreenRenderer: false,
         layout: new api.Layout({
           fit: api.Fit.Contain,
-          alignment: api.Alignment.Center,
+          alignment: api.Alignment.CenterLeft,
         }),
         onLoad: () => rive?.resizeDrawingSurfaceToCanvas(),
       });

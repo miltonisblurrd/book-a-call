@@ -1443,6 +1443,13 @@ body {
   height: 100%;
 }
 
+/* The artboard leaves ~64px empty before the letters. Pull them left so they meet the nav labels. */
+@media screen and (min-width: 768px) {
+  .nav-top-row .nav-logo-rive {
+    transform: translateX(calc(25px - 13.42%));
+  }
+}
+
 .mobile-nav-toggle {
   display: none;
   flex-direction: column;
