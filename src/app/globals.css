@@ -1429,6 +1429,20 @@ body {
   gap: 12px;
 }
 
+/* Logo artboard is 477×50. */
+.nav-top-row .nav-logo-rive {
+  width: min(477px, 72vw);
+  height: 50px;
+  margin-left: 0;
+  flex: 0 0 auto;
+}
+
+.nav-top-row .nav-logo-rive canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
 .mobile-nav-toggle {
   display: none;
   flex-direction: column;
@@ -1612,9 +1626,9 @@ body {
     white-space: nowrap;
   }
 
-  .nav-top-row .image-blurrd {
-    width: min(160px, 42vw);
-    max-width: 180px;
+  .nav-top-row .nav-logo-rive {
+    width: min(477px, calc(100vw - 88px));
+    max-width: none;
     flex-shrink: 1;
   }
 

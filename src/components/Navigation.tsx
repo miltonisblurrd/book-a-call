@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const SERVICE_LINKS = [
   { href: "/services/branding", label: "Branding" },
@@ -25,11 +25,22 @@ const INDUSTRY_LINKS = [
   { href: "/industries/marketplace", label: "Marketplace" },
 ] as const;
 
+type RiveRuntime = {
+  Rive: new (opts: Record<string, unknown>) => {
+    cleanup: () => void;
+    resizeDrawingSurfaceToCanvas: () => void;
+  };
+  Layout: new (opts: { fit: unknown; alignment: unknown }) => unknown;
+  Fit: { Contain: unknown };
+  Alignment: { Center: unknown };
+};
+
 export default function Navigation() {
   const pathname = usePathname();
   const [servicesOpen, setServicesOpen] = useState(false);
   const [industriesOpen, setIndustriesOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const logoCanvasRef = useRef<HTMLCanvasElement>(null);
 
   const isActive = (href: string) =>
     href === "/"
@@ -49,25 +60,59 @@ export default function Navigation() {
     return () => document.body.classList.remove("mobile-nav-open");
   }, [mobileOpen]);
 
+  useEffect(() => {
+    const canvas = logoCanvasRef.current;
+    if (!canvas) return;
+
+    let stopped = false;
+    let timer = 0;
+    let rive: { cleanup: () => void; resizeDrawingSurfaceToCanvas: () => void } | null =
+      null;
+
+    const boot = () => {
+      const api = (window as Window & { rive?: RiveRuntime }).rive;
+      if (!api?.Rive || stopped || rive) return false;
+      rive = new api.Rive({
+        src: "/logo.riv",
+        canvas,
+        autoplay: true,
+        artboard: "Artboard",
+        stateMachines: "State Machine 1",
+        useOffscreenRenderer: false,
+        layout: new api.Layout({
+          fit: api.Fit.Contain,
+          alignment: api.Alignment.Center,
+        }),
+        onLoad: () => rive?.resizeDrawingSurfaceToCanvas(),
+      });
+      return true;
+    };
+
+    if (!boot()) {
+      timer = window.setInterval(() => {
+        if (boot()) window.clearInterval(timer);
+      }, 50);
+    }
+
+    const onResize = () => rive?.resizeDrawingSurfaceToCanvas();
+    window.addEventListener("resize", onResize);
+
+    return () => {
+      stopped = true;
+      window.clearInterval(timer);
+      window.removeEventListener("resize", onResize);
+      rive?.cleanup();
+    };
+  }, []);
+
   return (
     <nav className="nav-master">
       <div className="nav-top">
         <div className="container home">
           <div className="wrapper-header nav-top-row">
             <Link href="/" className="nav-brand-link" aria-label="BLURRD Studio home">
-              <div
-                className="image-blurrd"
-                data-rive-url="/logo.riv"
-                data-rive-state-machine="State Machine 1"
-                data-rive-artboard="Artboard"
-                data-rive-autoplay="true"
-                data-rive-is-touch-scroll-enabled="false"
-                data-rive-automatically-handle-events="false"
-                data-rive-fit="contain"
-                data-rive-alignment="center"
-                data-animation-type="rive"
-              >
-                <canvas style={{ height: "100%", width: "100%" }} />
+              <div className="nav-logo-rive">
+                <canvas ref={logoCanvasRef} />
               </div>
             </Link>
 
