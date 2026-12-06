@@ -3,6 +3,7 @@ import fs from "fs";
 import path from "path";
 import {
   getAllCaseStudies,
+  getAllComparisons,
   getAllFaqs,
   getPublishedPosts,
 } from "@/lib/content";
@@ -42,6 +43,7 @@ const staticRoutes = [
   "/shopify-development",
   ...EXTRA_SERVICES.map((service) => service.path),
   "/blog",
+  "/compare",
   "/faqs",
   "/book-a-call",
   "/terms-of-service",
@@ -63,6 +65,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     routes.push({
       url: `${base}/blog/${post.slug}`,
       lastModified: fileLastModified(`content/blog/${post.slug}.md`),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    });
+  }
+
+  for (const comparison of getAllComparisons()) {
+    routes.push({
+      url: `${base}/compare/${comparison.slug}`,
+      lastModified: fileLastModified(`content/compare/${comparison.slug}.md`),
       changeFrequency: "monthly",
       priority: 0.7,
     });

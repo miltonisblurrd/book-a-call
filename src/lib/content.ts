@@ -28,6 +28,10 @@ export type ContentItem = {
   metaDescription?: string;
   categorySlug?: string;
   faqs?: { question: string; answer: string }[];
+  order?: number;
+  verdict?: string;
+  left?: string;
+  right?: string;
   caseStudy?: {
     eyebrow?: string;
     headline: string;
@@ -78,6 +82,10 @@ function readMarkdownFiles(subdir: string): ContentItem[] {
         metaDescription: data.metaDescription,
         categorySlug: data.categorySlug,
         faqs: data.faqs,
+        order: typeof data.order === "number" ? data.order : undefined,
+        verdict: data.verdict,
+        left: data.left,
+        right: data.right,
         caseStudy: data.caseStudy,
         content,
       };
@@ -130,6 +138,14 @@ export function getRecentPosts(excludeSlug: string, limit = 3) {
   return getPublishedPosts()
     .filter((post) => post.slug !== excludeSlug)
     .slice(0, limit);
+}
+
+export function getAllComparisons() {
+  return readMarkdownFiles("compare").sort((a, b) => (a.order ?? 0) - (b.order ?? 0));
+}
+
+export function getComparisonBySlug(slug: string) {
+  return getAllComparisons().find((item) => item.slug === slug) || null;
 }
 
 export function getAllFaqs() {

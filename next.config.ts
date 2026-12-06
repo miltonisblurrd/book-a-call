@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     "/sitemap.xml": [
       "./content/blog/**/*.md",
+      "./content/compare/**/*.md",
       "./content/faqs/**/*.md",
       "./content/case-studies/**/*.md",
     ],

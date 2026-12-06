@@ -2,6 +2,7 @@ import { INDUSTRIES, INDUSTRY_SLUGS } from "@/data/industries";
 import { OPERATING_SYSTEMS_HUB, OS_MODULES, OS_MODULE_LINKS } from "@/data/operating-systems";
 import { EXTRA_SERVICES } from "@/data/extra-services";
 import { BRANDING, ONGOING_SUPPORT, SEO_PAGE, WEBFLOW_PAGE, WEBSITES } from "@/data/services";
+import { getAllComparisons } from "@/lib/content";
 import { SITE_URL } from "@/lib/seo";
 
 export const dynamic = "force-static";
@@ -45,6 +46,10 @@ ${link("ShipNetwork", "/case-studies/shipnetwork", "Refreshed brand identity, ma
 ${link("About", "/about", "The team and how we work.")}
 ${link("FAQs", "/faqs", "Answers about pricing, timelines, and process.")}
 ${link("Blog", "/blog", "Articles on brand, websites, and software for service businesses.")}
+${link("Comparisons", "/compare", "Comparison guides. Each one follows a single comparison until you can see how the two sides work, and where they come apart.")}
+${getAllComparisons()
+  .map((item) => link(item.title, `/compare/${item.slug}`, item.verdict || item.description))
+  .join("\n")}
 `;
 
   return new Response(body, {
