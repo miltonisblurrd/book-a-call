@@ -68,6 +68,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ...metadata,
     openGraph: {
       ...metadata.openGraph,
+      type: "article",
       publishedTime: item.date,
       modifiedTime: item.date,
       authors: item.author ? [item.author] : undefined,
