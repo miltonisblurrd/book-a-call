@@ -457,7 +457,7 @@ export const SHOPIFY_PAGE: LandingPage = {
   serviceType: "Ecommerce development",
   audience: "Service businesses that sell products or equipment",
   h1: "Sell products online without a second brand.",
-  lead: "Custom Shopify stores for service companies that also sell equipment, parts, or products, designed to match the rest of the brand.",
+  lead: "Headless commerce and headless Shopify, including Shopify Hydrogen when the storefront is custom, for service companies that also sell equipment, parts, or products.",
   question: "When should a service business use Shopify?",
   answer:
     "When you sell physical products online: equipment, parts, filters, organizers, or merch. Shopify handles checkout, taxes, and shipping reliably, so we focus on making the store look like your brand, making product pages clear, and connecting orders to the rest of your business. If you only sell services, a booking flow on your website is usually the better fit.",

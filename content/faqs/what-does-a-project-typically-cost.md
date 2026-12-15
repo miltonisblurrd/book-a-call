@@ -1,33 +1,20 @@
 ---
-title: "What does a project typically cost?"
-description: "Projects start from $7,500, scoped on a call."
-category: "Pricing Engagements"
-categorySlug: "pricing-engagements"
-titleTag: "What Does a BLURRD Project Cost?"
-metaDescription: "BLURRD Studio projects start from $7,500. Brand, website, and operating system work are scoped on a 15-minute call. System work starts with an Operations Walkthrough."
+title: "How much does website design cost?"
+description: "Website design at BLURRD starts at $7,500. Page types, custom features, and a CRM connection change the number."
+category: "Pricing"
+categorySlug: "pricing"
+titleTag: "How Much Does Website Design Cost?"
+metaDescription: "Website design starts at $7,500. A small business site costs less than a custom build with accounts, a CRM connection, or a large page set. We scope it before work starts."
 ---
 
-Projects start from **$7,500**. That floor covers a defined brand, website, or first software module. The final number depends on which of those you need, and how much of the business the work has to carry after launch.
+Website design starts at $7,500. A small business website costs less when it is a focused set of pages. Web design pricing goes up with the number of page types, custom features, and whether the site has to talk to a CRM or the software your office already runs.
 
-## How the number is set
+## What changes the price
 
-We don't publish a price menu. A brand identity, a marketing site, and an operating system are different jobs, and one blended rate hides the scope. After a 15-minute call you get a proposal with the work, the timeline, and the price.
+**A small business website.** A homepage, a services page, proof of work, and a way to book a call is the lower end of that $7,500 start. You are paying for structure, writing, and a build your team can update, not a template with a logo swapped in.
 
-**Brand and website** work is usually scoped from that call. A site that explains services, service areas, and a booking path costs less than a site with a content system, many landing pages, and integrations.
+**Web design pricing for a larger site.** More templates, a blog or resource library, location pages, and a content migration add time. So does a booking flow, a customer account, or a quote form that has to land in the same system as the job.
 
-**Operating system** work starts with an [Operations Walkthrough](/faqs/what-is-an-operations-walkthrough) at **$1,500–$2,500**. The walkthrough maps how a job moves through the company: lead, schedule, crew, customer, invoice. That fee is credited toward the system if you build it with us. The build itself sits above the $7,500 floor once portals, payments, or inventory are in scope.
+**What we do not pad the invoice with.** Stock layout tweaks, a color change, and "SEO" as a line item with no redirects or titles. If the scope is a five-page service site, we say so.
 
-## What moves the price
-
-- How many roles the software has to serve: office, customer, and crew
-- Payments, QuickBooks, ads, or an existing tool the system has to talk to
-- How much content and how many page types the website needs
-- Whether the brand is a refresh or a new identity
-
-A longer feature wishlist does not move it. We price the path a job takes, then cut anything that does not sit on that path.
-
-## Compared with hiring
-
-An in-house designer or engineer is typically $100K or more per role per year, before recruiting. A low freelance rate often costs more once the work has to be redone. We start within two weeks and stay on after launch, including the system when that is part of the scope.
-
-If you want a number for your company, [book a 15-minute call](/book-a-call). If you only want a read on the current site first, the [free website audit](/audit) comes back within 24 hours.
+The Inspired Closets and How Much HVAC sites are the kind of build this covers: a public site that matches the way the company actually sells. See [websites](/services/websites) for the full scope, or [book a call](/book-a-call) if you want a number for your page list.

@@ -211,7 +211,7 @@ export const OS_MODULES: Record<OsModuleSlug, LandingPage> = {
     serviceType: "CRM development",
     audience: "Field service, construction, and logistics businesses",
     h1: "A CRM built around how your business sells.",
-    lead: "Every lead, customer, and project in one place, connected to the schedule, the crew, and the invoice.",
+    lead: "A CRM for a service business: every lead, customer, and project in one place, connected to the schedule, the crew, and the invoice.",
     question: "When does a service business need a custom CRM?",
     answer:
       "When the CRM stops at the sale. Off-the-shelf CRMs are built for sales teams, so they track the lead and then lose the thread once the job starts. A custom CRM for a service business follows the customer from first inquiry to scheduled visit, install, payment, and the next service call, with the same record shared by the office, the field, and the customer portal.",
@@ -508,7 +508,7 @@ export const OS_MODULES: Record<OsModuleSlug, LandingPage> = {
     serviceType: "Business intelligence software",
     audience: "Owners and managers of service businesses",
     h1: "Ask your business a question. Get a straight answer.",
-    lead: "Dashboards and AI insights built on your own leads, jobs, ads, and inventory, so decisions come from data instead of guesswork.",
+    lead: "A custom dashboard and AI insights built on your own leads, jobs, ads, and inventory, so decisions come from data instead of guesswork.",
     question: "What makes an AI dashboard useful?",
     answer:
       "The data underneath it. An AI dashboard can only explain what it can see, so the real work is connecting leads, jobs, schedules, inventory, payments, and ad spend first. That's why Inspired Closets asked for an AI dashboard and we built the operating system underneath it. Once the data is connected, AI can explain performance, spot patterns, and suggest next steps, while people stay in control of the decisions.",
@@ -581,7 +581,7 @@ export const OS_MODULES: Record<OsModuleSlug, LandingPage> = {
     serviceType: "Lead management software",
     audience: "Service businesses that spend on advertising",
     h1: "Know which ads turn into paid jobs.",
-    lead: "Every lead tracked from the first click or call to the booked job and the paid invoice.",
+    lead: "Lead management software that tracks every lead from the first click or call to the booked job and the paid invoice.",
     question: "What is lead tracking for a service business?",
     answer:
       "Lead tracking connects where a customer came from (an ad, your website, a referral) to what happened next: whether they booked, what service they needed, and whether they paid. When leads, jobs, and payments live in the same system, you can see which campaigns, services, and service areas actually make money, not just which ones get clicks.",
@@ -654,7 +654,7 @@ export const OS_MODULES: Record<OsModuleSlug, LandingPage> = {
     serviceType: "Scheduling software development",
     audience: "Field service and installation businesses",
     h1: "One schedule. Everyone sees the change.",
-    lead: "Designers, installers, and service calls on one calendar that updates the office, the crew, and the customer at the same time.",
+    lead: "Dispatch software and job scheduling for designers, installers, and service calls, on one calendar the office, the crew, and the customer see at the same time.",
     question: "Why build custom scheduling software?",
     answer:
       "Because your schedule isn't just a calendar. It depends on who's qualified for the job, what materials are ready, where the crew is, and what the customer was promised. Custom scheduling connects all of that to the job record, then pushes changes to the crew portal and the customer portal so nobody works from an old version.",
@@ -727,7 +727,7 @@ export const OS_MODULES: Record<OsModuleSlug, LandingPage> = {
     serviceType: "Inventory management software development",
     audience: "Installation, construction, and logistics businesses",
     h1: "Know what's in the warehouse without walking out there.",
-    lead: "Materials, quantities, receiving, and what's allocated to each job, tracked in the same system as your projects.",
+    lead: "An inventory tracking app for materials, quantities, receiving, and what's allocated to each job, in the same system as your projects.",
     question: "Why connect inventory to your projects?",
     answer:
       "Because materials are where margins disappear. When inventory is disconnected from jobs, companies reorder what they already have, lose track of what's been received, and find out a job is short when the crew is already on site. Connected inventory shows what's in stock, what's coming in, and what's set aside for each project.",
@@ -800,7 +800,7 @@ export const OS_MODULES: Record<OsModuleSlug, LandingPage> = {
     serviceType: "Payment system integration",
     audience: "Service and installation businesses",
     h1: "Jobs, invoices, and payments that match.",
-    lead: "Payments tied to every job, with Stripe and QuickBooks connected, so you can see who owes what without reconciling by hand.",
+    lead: "Invoicing software for contractors: payments tied to every job, with Stripe and QuickBooks connected, so you can see who owes what without reconciling by hand.",
     question: "Why connect payments to the job record?",
     answer:
       "So the money and the work tell the same story. When payments live in a separate app, someone has to match deposits to jobs by hand, and outstanding balances get missed. When invoices and payments are part of the job record, managers see balances next to the work, customers pay online, and QuickBooks gets clean data.",

@@ -159,7 +159,7 @@ export const EXTRA_SERVICES: LandingPage[] = [
     serviceType: "Web development",
     audience: "Companies launching or rebuilding a website or web app",
     h1: "Web development for the front of the site and the system behind it.",
-    lead: "Full-stack builds: the pages people use, and the accounts, data, APIs, and content tools that make those pages work. A stack chosen for the project, not a single framework we force on everyone.",
+    lead: "Custom web application development: the pages people use, and the accounts, data, APIs, and content tools that make those pages work. A stack chosen for the project, not a single framework we force on everyone.",
     question: "What does custom web development include?",
     answer:
       "The plan, the stack, the interface, the backend, and the launch checks. That can mean customer accounts, carts, and checkout; authentication and permissions; a content delivery setup; scheduled jobs; and APIs into CRMs, marketing tools, and payment processors. The site is responsive, because people move between a laptop, a phone, and a tablet. A bespoke or headless CMS lets your team publish without breaking the layout. We take over in-progress rebuilds as well as new sites, including booking flows and third-party tools that were already chosen.",
@@ -255,7 +255,7 @@ export const EXTRA_SERVICES: LandingPage[] = [
     serviceType: "Enterprise software",
     audience: "Organizations replacing internal tools or connecting mobile apps to existing systems",
     h1: "Enterprise apps that connect to the systems you already run.",
-    lead: "iOS, Android, and cross-platform apps for employees, partners, and customers. Permissions, sensitive data, and integrations with CRM, ERP, and legacy tools are part of the design, not a phase at the end.",
+    lead: "Enterprise app development for employees, partners, and customers. Permissions, sensitive data, and integrations with CRM, ERP, and legacy tools are part of the design, not a phase at the end.",
     question: "What is enterprise mobile app development?",
     answer:
       "Designing and building apps for an organization, not a single consumer download. They have to talk to core business systems, support role-based permissions, protect sensitive data, and hold up as more teams use them. That includes internal tools and dashboards, replacements for off-the-shelf software that forces workarounds, customer-facing apps, and modernization of aging platforms. We can build from your designs, or run strategy, research, prototyping, and engineering as one team. Off-the-shelf software is still the right answer when the process is standard and a mature product already covers it. We will say that.",
@@ -354,7 +354,7 @@ export const EXTRA_SERVICES: LandingPage[] = [
     serviceType: "Product design",
     audience: "Startups and product teams designing a web or mobile product",
     h1: "Product design that decides what to build, then how it looks.",
-    lead: "Research, product structure, interface, and a design system. UI is one part of that. Strategy and the component library are the rest. We can design only, or design and build.",
+    lead: "Digital product design: research, product structure, interface, and a design system. UI is one part of that. Strategy and the component library are the rest.",
     question: "What is digital product design?",
     answer:
       "The work of shaping a web app, mobile app, or platform so business goals and user experience stay in the same conversation. It includes product strategy and the value proposition, UX research and audits, information architecture and user flows, wireframes and interactive prototypes, UI and interaction design, and a design system. Success metrics are set in discovery: retention for a consumer app, task completion for an internal tool, conversion for a store. We design for startups shaping an MVP, B2B SaaS teams, companies modernizing a legacy product, and teams in fintech, health, and commerce where trust and clarity are the product.",
@@ -404,7 +404,7 @@ export const EXTRA_SERVICES: LandingPage[] = [
     serviceType: "UX design",
     audience: "Teams designing or fixing a website, app, or dashboard",
     h1: "UX and UI that change what people finish, not only how it looks.",
-    lead: "Research, user stories, flows, wireframes, and high-fidelity UI. The point is fewer drop-offs, clearer onboarding, and a product people can use without a tour.",
+    lead: "A UX design agency practice in one engagement: research, user stories, flows, wireframes, and high-fidelity UI, so people finish the task without a tour.",
     question: "Do you need both UI and UX?",
     answer:
       "Usually yes. UX is the structure: research, stories, flows, and architecture. UI is the interface people see and touch, including motion and micro-interactions. A polished UI on a confusing flow still loses the task. A correct flow with a careless interface still feels unfinished. We do both, and we can do a narrower slice, such as wireframes for a team that already has a visual system, or a UI pass on an approved architecture.",
@@ -504,7 +504,7 @@ export const EXTRA_SERVICES: LandingPage[] = [
     serviceType: "Strategy",
     audience: "Teams planning a brand, product, or site before a build",
     h1: "A roadmap your team can build, not a deck that sits.",
-    lead: "Business goals, user needs, and the technology between them, turned into positioning, priorities, and a sequence. Strategy alone, or strategy inside the build.",
+    lead: "A digital strategy agency engagement: business goals, user needs, and the technology between them, turned into positioning, priorities, and a sequence.",
     question: "What are digital strategy services?",
     answer:
       "They define where to go next and the order of work, before design and development spend the budget. Business strategy sets revenue, growth, and position. Digital strategy turns that into brand, product, and technology choices. The work covers product strategy and market fit, brand positioning and messaging, competitive and user research, go-to-market planning, and digital transformation for teams modernizing legacy tools without stopping operations. It is for a rebuild, a founder testing direction, a brand entering a new market, or a team that wants an outside read. Metrics are chosen up front, so conversion, adoption, or growth is judged against the plan.",

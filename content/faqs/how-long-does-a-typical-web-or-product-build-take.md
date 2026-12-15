@@ -1,33 +1,20 @@
 ---
-title: "How long does a typical web or product build take?"
-description: "Timelines that respect quality."
-category: "Web Product Development"
-categorySlug: "web-product-development"
-titleTag: "How Long Does a Web or Product Build Take?"
-metaDescription: "Most web and product builds take 3 to 8 weeks depending on scope, content readiness, integrations, and how quickly feedback and decisions come back."
+title: "How long does it take to build a website?"
+description: "A focused website is often a few weeks after the content and the page list are settled. Larger builds ship in phases."
+category: "Pricing"
+categorySlug: "pricing"
+titleTag: "How Long Does It Take to Build a Website?"
+metaDescription: "A focused website often takes a few weeks once the page list and content are ready. Larger sites ship in phases so the first version can go live before every template is done."
 ---
 
-Most builds take 3 to 8 weeks depending on scope. I move faster when content is ready and decisions are made quickly — especially in sprint formats where timeline and deliverables are locked upfront.
+A focused website often takes a few weeks once the page list and the content are ready. A larger site, a store, or a build that connects to a CRM takes longer, and we ship it in phases so the first version is live before every template is finished.
 
-## What affects timeline
+## What the calendar actually depends on
 
-**Scope**
-- A marketing site with five pages is faster than a web app with auth and dashboards
-- Integrations — payments, CMS, analytics, APIs — add time when they are complex
-- Custom design vs. adapting an existing system
+**Content.** The slow part is usually copy, photos, and decisions, not the code. A site with approved writing and real project photos moves. A site waiting on a logo that is still in review does not.
 
-**Your side**
-- Content and assets ready before build starts
-- Feedback returned within agreed review windows
-- Stakeholder alignment before development begins — not mid-build pivots
+**Page types, not page count.** Ten pages that share one template are faster than five pages that each need a new layout. Service pages, a case study template, and a blog are a known shape. A custom calculator or a logged-in portal is a different project.
 
-**Typical ranges**
-- Landing page or focused sprint: 1 to 2 weeks
-- Marketing site: 3 to 5 weeks
-- Web app or product front end: 5 to 8+ weeks
+**Integrations.** A form that emails you is quick. A form that creates a lead in a custom CRM, notifies a crew, and starts a job record is part of an [operating system](/services/operating-systems), and we schedule it that way.
 
-## Why this matters
-
-Unrealistic timelines lead to cut corners or blown deadlines. Honest scoping upfront keeps quality high and gets you to launch without the chaos of a rushed build.
-
-See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to get a realistic timeline for your project.
+We would rather launch the pages that bring in calls, then add the library, the locations, and the extras. [How Much HVAC](/case-studies/how-much) is the pattern: the public site and the system behind the jobs were scoped as work the business could use, not as a single endless reveal. [Book a call](/book-a-call) if you have a date you are trying to hit.

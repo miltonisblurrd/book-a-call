@@ -1,33 +1,22 @@
 ---
-title: "What is a headless website and when should I use it?"
-description: "Use headless when you need control."
-category: "Web Product Development"
-categorySlug: "web-product-development"
-titleTag: "Headless Websites: When They Make Sense"
-metaDescription: "A headless website separates the front end from the content backend for speed, design flexibility, and custom UX beyond standard CMS themes."
+title: "What is a headless CMS?"
+description: "A headless CMS stores content in one place and sends it to the website, app, or store through an API. The public site is built separately."
+category: "Websites"
+categorySlug: "websites"
+titleTag: "What Is a Headless CMS?"
+metaDescription: "A headless CMS stores content separately from the website and delivers it through an API. Use one when editors need to publish and the public site has to stay fast and custom."
 ---
 
-A headless website separates the front end from the content or commerce backend. I recommend it when you need speed, design flexibility, or custom UX that goes beyond what a standard CMS theme can deliver.
+A headless CMS stores your content in one place and sends it to the website, an app, or a store through an API. The public site is built separately, so editors can publish without touching the layout. A headless website is that public site: the pages people see, fed by the CMS instead of edited inside the page builder.
 
-## How headless works
+## When it is the right tool
 
-**The split**
-- Content lives in a CMS or commerce platform (Sanity, Contentful, Shopify)
-- Your front end is built with a modern framework like Next.js or Astro
-- Content is delivered via API — your site pulls what it needs, when it needs it
+Use a headless CMS when marketing has to publish often and the site has a custom front end you do not want them to break. Blogs, resource libraries, location pages, and product stories fit. Sanity and Contentful are the usual picks. The CMS is the filing cabinet. Next.js or a similar framework is the site.
 
-**When it makes sense**
-- You want a fully custom design without theme limitations
-- Performance matters: static generation, edge caching, and fast page loads
-- Content needs to power multiple channels — web, app, email, or print
-- Your team needs a clean editing experience without touching code
+Skip it when the site is a handful of pages that rarely change. A simpler CMS, or even a well-structured marketing site without a second system, is easier to own. Headless is a split you pay for in setup so you do not pay for it in broken layouts later.
 
-**When it might be overkill**
-- A simple brochure site with rarely updated content
-- Tight budget and timeline where a Webflow or WordPress site would suffice
+## What we set up
 
-## Why this matters
+The content model comes first: which fields exist, who can edit them, and what a draft looks like before it is live. Then the site reads that content and renders it. Editors get a preview. Developers get a front end that is not a pile of plugins.
 
-Headless gives you control over both sides: how content is managed and how the site looks and performs. It is the right choice when a template-based CMS would compromise your brand or product experience.
-
-See the full scope on [web and product development](/services/operating-systems), or [book a call](/book-a-call) to see if headless fits your project.
+If you also sell on Shopify, headless commerce is a related choice and a bigger one. Read [Shopify development](/shopify-development) for that path. For a marketing site, start with [web development](/services/website-development). [ShipNetwork](/case-studies/shipnetwork) is the kind of company where the public site and the operating tools are not the same product, which is the situation headless is for. [Book a call](/book-a-call) if you are choosing between a page builder and a CMS your team can keep.

@@ -157,39 +157,39 @@ export function getFaqBySlug(slug: string) {
 }
 
 const FEATURED_FAQ_SLUGS = [
-  "who-do-you-work-with",
-  "do-you-offer-a-free-website-audit",
-  "what-is-an-operations-walkthrough",
   "what-does-a-project-typically-cost",
-  "can-i-start-small-before-committing-to-a-bigger-project",
-  "do-you-provide-weekly-updates-during-a-build",
+  "how-long-does-a-typical-web-or-product-build-take",
+  "how-much-does-it-cost-to-build-an-app",
+  "how-much-does-a-crm-cost",
+  "how-to-choose-a-web-design-agency",
+  "local-seo-for-contractors",
 ] as const;
 
 export const BRANDING_FEATURED_FAQ_SLUGS = [
-  "what-does-enterprise-brand-identity-include",
-  "how-long-does-enterprise-branding-take",
-  "can-branding-scale-across-products-and-markets",
-  "how-do-you-handle-enterprise-rebrands",
-  "what-is-the-investment-for-enterprise-branding",
-  "can-you-work-with-our-internal-brand-team",
+  "what-is-the-typical-investment-for-branding-design-or-development",
+  "how-much-does-a-logo-cost",
+  "how-to-create-brand-guidelines",
+  "what-is-ecommerce-branding",
+  "what-is-social-media-branding",
+  "startup-branding",
 ] as const;
 
 export const DESIGN_FEATURED_FAQ_SLUGS = [
-  "whats-included-in-a-web-product-design-project",
-  "how-long-does-a-design-project-take",
-  "do-you-design-web-apps-and-dashboards",
-  "can-you-work-with-our-internal-product-team",
-  "what-does-product-design-typically-cost",
-  "how-do-design-files-hand-off-to-development",
+  "what-does-a-project-typically-cost",
+  "what-is-the-difference-between-ui-and-ux-design",
+  "what-is-a-saas-landing-page",
+  "how-to-choose-a-web-design-agency",
+  "how-much-does-a-website-redesign-cost",
+  "how-to-improve-website-speed",
 ] as const;
 
 export const DEVELOPMENT_FEATURED_FAQ_SLUGS = [
-  "whats-included-in-a-development-project",
-  "how-long-does-a-development-project-take",
-  "do-you-build-websites-and-web-apps",
-  "can-you-migrate-or-rebuild-an-existing-product",
-  "what-does-development-typically-cost",
-  "can-you-work-with-our-internal-engineering-team",
+  "how-much-does-it-cost-to-build-an-app",
+  "native-app-vs-hybrid-app",
+  "how-much-does-a-crm-cost",
+  "what-is-a-client-portal",
+  "what-is-a-custom-dashboard",
+  "crm-for-contractors",
 ] as const;
 
 const SERVICE_FEATURED_FAQ_SLUGS = [

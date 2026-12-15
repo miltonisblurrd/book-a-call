@@ -59,7 +59,7 @@ export const INDUSTRIES: Record<IndustrySlug, LandingPage & { card: string }> = 
     serviceType: "Custom software development",
     audience: "Closet and home organization companies",
     h1: "The operating system for closet companies.",
-    lead: "Designers, installers, and the warehouse on one system: leads, projects, schedules, materials, and payments.",
+    lead: "Closet design software for designers, installers, and the warehouse: leads, projects, schedules, materials, and payments on one system.",
     question: "What software does a closet company need?",
     answer:
       "A closet company runs three businesses at once: design consultations, custom installs, and a warehouse full of expensive materials. The software has to connect all three. Designers need their leads and appointments, installers need job packets and material lists on their phone, the warehouse needs receiving and stock tracking, and management needs to see it all. Generic CRMs cover the sale and stop there.",
@@ -135,7 +135,7 @@ export const INDUSTRIES: Record<IndustrySlug, LandingPage & { card: string }> = 
     serviceType: "Branding, web design, and software development",
     audience: "HVAC companies",
     h1: "Brand, website, and software for HVAC companies.",
-    lead: "From the van wrap to the quote form to the job record, one team builds what customers see and what your techs use.",
+    lead: "HVAC dispatch software and HVAC scheduling live with the brand and the website: one team builds what customers see and what your techs use.",
     question: "What does an HVAC company need online?",
     answer:
       "A brand people remember from the van, a website that turns searches into quote requests, and a system behind it that handles what happens next: fast replies to new leads, scheduling, a crew portal for installers, a customer portal for appointments and payments, and records of every job. How Much HVAC has all of it, built by us, from the logo to the installer portal.",
@@ -210,7 +210,7 @@ export const INDUSTRIES: Record<IndustrySlug, LandingPage & { card: string }> = 
     serviceType: "Branding, web design, and software development",
     audience: "Plumbing companies",
     h1: "Plumbing companies that look as good as their work.",
-    lead: "A brand and website that win the emergency call, and a system that gets the right tech there with the right information.",
+    lead: "Plumbing scheduling software and plumbing dispatch sit behind a brand and website that win the emergency call and get the right tech there.",
     question: "What should a plumbing company's website and software do?",
     answer:
       "Win the call when something breaks, then keep the job organized. The website needs fast mobile pages, clear service areas, and one-tap calling or booking. Behind it, the office needs every call and form in one lead list, dispatch that updates the tech's phone, a place for techs to log notes and photos, and online payment so invoices don't sit open.",
@@ -284,7 +284,7 @@ export const INDUSTRIES: Record<IndustrySlug, LandingPage & { card: string }> = 
     serviceType: "Branding, web design, and software development",
     audience: "Construction and contracting companies",
     h1: "Construction brands and software built for the field.",
-    lead: "A brand that wins the bid, a website that shows the work, and job tracking your crews can open on a phone.",
+    lead: "Construction scheduling software and contractor estimating sit with a brand that wins the bid and job tracking crews can open on a phone.",
     question: "What do construction companies need from their brand and software?",
     answer:
       "On the outside, a brand and website that show a company big and reliable enough to trust with the project: real work, clear capabilities, and a professional look across trucks, signs, and proposals. On the inside, one place for projects, crews, schedules, materials, and photos, so the office and the field work from the same information instead of calls and texts.",
@@ -358,7 +358,7 @@ export const INDUSTRIES: Record<IndustrySlug, LandingPage & { card: string }> = 
     serviceType: "Branding and web design",
     audience: "3PL, fulfillment, and logistics companies",
     h1: "Logistics brands people remember.",
-    lead: "Rebrands, websites, and landing pages for 3PL and fulfillment companies with long sales cycles and buyers who compare everyone.",
+    lead: "3PL software, ecommerce fulfillment, rebrands, and landing pages for companies with long sales cycles and buyers who compare everyone.",
     question: "How should a 3PL or logistics company market itself?",
     answer:
       "Logistics buyers compare a lot of companies that sound the same. The ones that win build recognition and trust before the quote: a distinct, people-focused brand, a website that explains services clearly for different buyer types, and content organized so search engines and AI assistants can explain what you do. That's the shift ShipNetwork made from conversion-only marketing to brand awareness.",

@@ -1,22 +1,20 @@
 ---
-title: "What is the typical investment for branding, design, or development?"
-description: "Projects from $7,500, scoped on a call."
-category: "Pricing Engagements"
-categorySlug: "pricing-engagements"
-titleTag: "Pricing: Typical Investment Ranges"
-metaDescription: "BLURRD Studio projects start from $7,500. Brand, website, and operating system work are scoped on a call. System work starts with an Operations Walkthrough credited to the build."
+title: "How much does branding cost?"
+description: "Branding projects start at $7,500. A focused identity costs less than a full rebrand with templates and rollout files."
+category: "Branding"
+categorySlug: "branding"
+titleTag: "How Much Does Branding Cost?"
+metaDescription: "Branding starts at $7,500. A focused identity costs less than a full rebrand with templates, a guidelines file, and rollout assets for trucks, quotes, and the website."
 ---
 
-Projects start from **$7,500**. The final number depends on whether you need brand, website, an operating system, or a combination.
+Branding starts at $7,500. A focused identity costs less than a full rebrand with templates and rollout files. A branding package can be a logo, color, and type, or it can be the whole system your trucks, quotes, uniforms, and website have to share.
 
-## How we scope it
+## What you are buying
 
-We price based on outcomes and deliverables — not vague hourly guesses. After a short intro call (or an Operations Walkthrough for system work), you get a clear proposal.
+**A focused identity.** Naming is already done. You need a mark, a palette, type, and a short rules file so the next person who makes a flyer does not invent a second brand. That is the lower end.
 
-**Brand and website** usually go from the call to a proposal. **Operating system** work starts with an Operations Walkthrough ($1,500–$2,500 depending on company size). That fee is credited toward your system build.
+**A branding package for a company that shows up in the field.** Service businesses need the logo to work on a van, a yard sign, an embroidered shirt, and a phone screen. We design for those surfaces on purpose. The Inspired Closets identity had to survive a showroom and a job site, not only a homepage.
 
-## What drives the number
+**A rebrand.** You already have customers, trucks, and a website. The cost includes what changes, what stays, and the files someone else will produce. The fee is scoped from that list, not from a menu of logo options.
 
-Number of pages or workflows, integrations (Stripe, QuickBooks, ads, CRM), how many roles use the system, and whether we are building new or replacing tools you already have.
-
-[Book a call](/book-a-call) for a scoped recommendation, or start with a [free website audit](/audit).
+Development is a separate number, also starting at $7,500, when the identity has to become a site or software. See [brand identity](/services/branding) for the deliverables, or [book a call](/book-a-call) and we will tell you which scope you actually need.

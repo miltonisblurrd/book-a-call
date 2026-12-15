@@ -59,7 +59,7 @@ export default function FaqsPage() {
                     href={`/faqs/${faq.slug}`}
                     className="text-paragraph-article-header u-mb-0"
                   >
-                    View Question
+                    {faq.title}
                   </Link>
                 </div>
               </article>
